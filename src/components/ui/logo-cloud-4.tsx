@@ -17,7 +17,7 @@ export function LogoCloud({ logos }: LogoCloudProps) {
     <div className="relative mx-auto max-w-3xl bg-gradient-to-r from-secondary via-transparent to-secondary py-6 md:border-x">
       <div className="-translate-x-1/2 -top-px pointer-events-none absolute left-1/2 w-screen border-t" />
 
-      <InfiniteSlider gap={42} reverse>
+      <InfiniteSlider gap={42} reverse duration={25}>
         {logos.map((logo) => (
           <img
             alt={logo.alt}
