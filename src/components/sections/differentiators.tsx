@@ -3,6 +3,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Gem, Palette, Scaling } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
+import React from 'react';
 
 const differentiators = [
   {
@@ -25,22 +26,35 @@ const differentiators = [
 export default function DifferentiatorsSection() {
   return (
     <section className="relative py-20 lg:py-32 bg-secondary overflow-hidden">
-      <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <div className="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-0 translate-x-1/2 translate-y-1/2 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
-      </div>
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
             <AnimateWrapper key={item.title} delay={`${index * 50}ms`}>
-              <Card className="text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-2 bg-card/60 backdrop-blur-sm border-white/10 hover:border-accent/30">
-                <CardHeader className="flex flex-col items-center">
-                  <div className="mb-4">{item.icon}</div>
-                  <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground">{item.description}</p>
-                </CardContent>
+              <Card
+                onMouseMove={(e: React.MouseEvent<HTMLDivElement>) => {
+                  const card = e.currentTarget;
+                  const rect = card.getBoundingClientRect();
+                  card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+                  card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+                }}
+                className="group relative text-center h-full transition-all duration-300 bg-card/80 backdrop-blur-sm border border-transparent hover:border-accent/20 hover:shadow-xl hover:-translate-y-1"
+              >
+                <div 
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-px rounded-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  style={{
+                    background: 'radial-gradient(350px circle at var(--mouse-x) var(--mouse-y), rgba(212, 175, 55, 0.15), transparent 80%)'
+                  }}
+                />
+                <div className="relative h-full">
+                  <CardHeader className="flex flex-col items-center">
+                    <div className="mb-4">{item.icon}</div>
+                    <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground">{item.description}</p>
+                  </CardContent>
+                </div>
               </Card>
             </AnimateWrapper>
           ))}
