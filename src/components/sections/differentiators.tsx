@@ -4,7 +4,6 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Gem, Palette, Scaling } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
 import React from 'react';
-import { BackgroundGradient } from '@/components/ui/background-gradient';
 
 const differentiators = [
   {
@@ -31,17 +30,15 @@ export default function DifferentiatorsSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
             <AnimateWrapper key={item.title} delay={`${index * 30}ms`}>
-              <BackgroundGradient containerClassName="rounded-lg h-full">
-                <Card className="text-center h-full bg-card border-0 px-5 py-8">
-                  <CardHeader className="flex flex-col items-center p-0">
-                    <div className="mb-4">{item.icon}</div>
-                    <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent className="p-0 mt-4">
-                    <p className="text-muted-foreground">{item.description}</p>
-                  </CardContent>
-                </Card>
-              </BackgroundGradient>
+              <Card className="text-center h-full bg-card px-5 py-8 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                <CardHeader className="flex flex-col items-center p-0">
+                  <div className="mb-4">{item.icon}</div>
+                  <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="p-0 mt-4">
+                  <p className="text-muted-foreground">{item.description}</p>
+                </CardContent>
+              </Card>
             </AnimateWrapper>
           ))}
         </div>
