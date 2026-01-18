@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import Image from 'next/image';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import AnimateWrapper from '@/components/animate-wrapper';
@@ -35,6 +35,15 @@ const projects: Project[] = [
 
 export default function ProjectsGallery() {
   const [lightboxImage, setLightboxImage] = useState<string | null>(null);
+  const videoRefs = useRef<Map<string, HTMLVideoElement | null>>(new Map());
+
+  const handleVideoPlay = (videoId: string) => {
+    videoRefs.current.forEach((videoEl, id) => {
+      if (videoEl && id !== videoId) {
+        videoEl.pause();
+      }
+    });
+  };
 
   return (
     <section id="projetos" className="py-20 lg:py-32 bg-secondary">
@@ -47,20 +56,19 @@ export default function ProjectsGallery() {
           {projects.map((project, index) => (
             <AnimateWrapper key={`${project.id}-${index}`} delay={`${index * 50}ms`}>
               {project.type === 'video' ? (
-                <div className="relative overflow-hidden rounded-lg shadow-md group">
+                <div className="relative overflow-hidden rounded-lg shadow-md">
                   <video
+                    ref={(el) => videoRefs.current.set(project.id, el)}
                     src={project.src}
                     poster={project.poster}
-                    autoPlay
-                    loop
-                    muted
+                    controls
                     playsInline
-                    className="w-full h-auto object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
+                    className="w-full h-auto object-cover"
                     aria-label={project.alt}
+                    onPlay={() => handleVideoPlay(project.id)}
                   >
                     Seu navegador não suporta a tag de vídeo.
                   </video>
-                  <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
               ) : (
                 <div
