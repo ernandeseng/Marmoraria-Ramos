@@ -42,7 +42,7 @@ export const BackgroundGradient = ({
         }}
         className={cn(
           "absolute inset-0 rounded-lg z-[1] opacity-60 group-hover:opacity-100 blur-xl transition duration-500 will-change-transform",
-          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(var(--accent)),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(var(--primary)),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(var(--accent)),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(var(--primary)),transparent)]"
+          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(210_29%_24%),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(210_29%_24%),transparent)]"
         )}
       />
       <motion.div
@@ -63,7 +63,7 @@ export const BackgroundGradient = ({
         }}
         className={cn(
           "absolute inset-0 rounded-lg z-[1] will-change-transform",
-          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(var(--accent)),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(var(--primary)),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(var(--accent)),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(var(--primary)),transparent)]"
+          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(210_29%_24%),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(210_29%_24%),transparent)]"
         )}
       />
 

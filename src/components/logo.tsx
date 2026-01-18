@@ -5,7 +5,7 @@ const Logo = (props: React.SVGProps<SVGSVGElement>) => (
     <text
       x="0"
       y="22"
-      fontFamily="var(--font-raleway), sans-serif"
+      fontFamily="Raleway, sans-serif"
       fontSize="19"
       fontWeight="600"
       fill="currentColor"
