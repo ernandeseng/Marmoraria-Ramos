@@ -1,3 +1,5 @@
+'use client';
+
 import { LogoCloud } from "@/components/ui/logo-cloud-4";
 import AnimateWrapper from '@/components/animate-wrapper';
 

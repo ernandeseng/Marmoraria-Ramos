@@ -1,3 +1,5 @@
+'use client';
+
 import { Briefcase, CalendarDays, Layers } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
 import AnimatedCounter from '@/components/animated-counter';

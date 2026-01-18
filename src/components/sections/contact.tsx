@@ -1,3 +1,5 @@
+'use client';
+
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
 import Map from '@/components/map';
