@@ -1,14 +1,8 @@
 'use client'
 
 export default function Map() {
-  const lat = -21.0428;
-  const lon = -48.5369;
-  const bboxLeft = lon - 0.01;
-  const bboxRight = lon + 0.01;
-  const bboxTop = lat + 0.01;
-  const bboxBottom = lat - 0.01;
-
-  const mapUrl = `https://www.openstreetmap.org/export/embed.html?bbox=${bboxLeft},${bboxBottom},${bboxRight},${bboxTop}&layer=mapnik&marker=${lat},${lon}`;
+  const address = "Rua 9, nº 165, Polo Industrial, Colina - SP, 14773-058";
+  const mapUrl = `https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=&z=17&ie=UTF8&iwloc=&output=embed`;
 
   return (
     <div className="w-full h-full">
@@ -23,6 +17,8 @@ export default function Map() {
         title="Mapa da Marmoraria Ramos"
         aria-label="Mapa da Marmoraria Ramos"
         style={{ border: 0 }}
+        loading="lazy"
+        allowFullScreen
       ></iframe>
     </div>
   );
