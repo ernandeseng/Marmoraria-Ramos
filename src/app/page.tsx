@@ -12,9 +12,10 @@ import TestimonialsSection from '@/components/sections/testimonials';
 import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 import BrandsSlider from '@/components/sections/brands-slider';
+import BackToTopButton from '@/components/back-to-top-button';
 
 export default function Home() {
-  const whatsappNumber = "5517999999999"; // Replace with your actual WhatsApp number
+  const whatsappNumber = "5517991623444"; // Replace with your actual WhatsApp number
 
   return (
     <div className="flex flex-col min-h-screen bg-background">

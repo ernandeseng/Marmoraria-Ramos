@@ -9,7 +9,6 @@ const quickLinks = [
   { href: "#home", label: "Home" },
   { href: "#servicos", label: "Serviços" },
   { href: "#sobre", label: "Sobre" },
-  { href: "#catalogo", label: "Catálogo" },
   { href: "#projetos", label: "Projetos" },
   { href: "#contato", label: "Contato" },
 ];
@@ -22,8 +21,8 @@ const socialLinks = [
 
 const contactInfo = {
     address: "Rua 9, nº 165, Bairro Polo Industrial, Colina - SP, 14773-058",
-    phone: "(17) 99999-9999",
-    whatsappHref: "https://wa.me/5517999999999?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.",
+    phone: "(17) 99162-3444",
+    whatsappHref: "https://wa.me/5517991623444?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.",
     email: "contato@marmorariaramos.com.br",
     emailHref: "mailto:contato@marmorariaramos.com.br",
 };
