@@ -21,15 +21,15 @@ export default function HeroSection() {
       )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex flex-col items-center p-4">
-        <div className="mb-[30px] animate-fade-in-up">
+        <div className="mt-16 mb-10 animate-logo-fade-in">
           <div className="animate-logo-float">
             <Image
                 src="https://i.imgur.com/0lDQob8.jpeg"
                 alt="Marmoraria Ramos Logo"
-                width={240}
-                height={229}
+                width={300}
+                height={287}
                 priority
-                className="drop-shadow-2xl"
+                className="w-[200px] md:w-[300px] h-auto drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]"
             />
           </div>
         </div>
@@ -69,6 +69,20 @@ export default function HeroSection() {
           animation: fadeInUp 0.8s ease-out forwards;
           opacity: 0;
         }
+
+        @keyframes fadeIn {
+          from {
+            opacity: 0;
+          }
+          to {
+            opacity: 1;
+          }
+        }
+        .animate-logo-fade-in {
+          animation: fadeIn 1s ease-out forwards;
+          opacity: 0;
+        }
+
         @keyframes logo-float {
           0%, 100% {
             transform: translateY(0px);
