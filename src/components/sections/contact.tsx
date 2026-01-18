@@ -1,6 +1,6 @@
 'use client';
 
-import { Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { Clock, MapPin, Phone } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
 import Map from '@/components/map';
 import { Button } from '@/components/ui/button';
@@ -25,7 +25,7 @@ type ContactSectionProps = {
 };
 
 export default function ContactSection({ whatsappNumber }: ContactSectionProps) {
-  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.`;
+  const whatsappLink = `https://wa.me/55${whatsappNumber.replace(/\D/g, '')}?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.`;
 
   return (
     <section id="contato" className="py-20 lg:py-32 bg-background">
@@ -38,7 +38,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
         </AnimateWrapper>
 
         <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-          <AnimateWrapper delay="100ms">
+          <AnimateWrapper delay="50ms">
             <div className="bg-card p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center h-full">
               <h3 className="font-headline text-2xl font-semibold text-primary mb-4">Pronto para Começar?</h3>
               <p className="text-muted-foreground mb-8 max-w-sm">
@@ -53,7 +53,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
             </div>
           </AnimateWrapper>
 
-          <AnimateWrapper delay="200ms">
+          <AnimateWrapper delay="100ms">
             <div className="space-y-8">
               {contactDetails.map(detail => (
                 <div key={detail.title} className="flex items-start gap-4">
@@ -70,14 +70,14 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
                   <div>
                     <h4 className="font-semibold text-lg">WhatsApp</h4>
                     <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
-                      ({whatsappNumber.slice(2, 4)}) {whatsappNumber.slice(4, 9)}-{whatsappNumber.slice(9)}
+                      ({whatsappNumber.slice(0, 2)}) {whatsappNumber.slice(2, 7)}-{whatsappNumber.slice(7)}
                     </a>
                   </div>
                 </div>
             </div>
           </AnimateWrapper>
         </div>
-        <AnimateWrapper className="mt-16" delay="300ms">
+        <AnimateWrapper className="mt-16" delay="150ms">
           <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md">
             <Map />
           </div>

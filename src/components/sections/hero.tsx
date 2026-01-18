@@ -35,21 +35,21 @@ export default function HeroSection() {
           </div>
         </div>
         <div className="overflow-hidden">
-          <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight animate-fade-in-up [animation-delay:0.2s]">
+          <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight animate-fade-in-up [animation-delay:0.1s]">
             Elegância e Qualidade
           </h1>
         </div>
         <div className="overflow-hidden">
-          <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight animate-fade-in-up [animation-delay:0.4s]">
+          <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight animate-fade-in-up [animation-delay:0.2s]">
             em Mármore e Granito
           </h1>
         </div>
         <div className="overflow-hidden mt-4">
-          <p className="max-w-2xl mx-auto text-base sm:text-lg text-neutral-200 animate-fade-in-up [animation-delay:0.6s]">
+          <p className="max-w-2xl mx-auto text-base sm:text-lg text-neutral-200 animate-fade-in-up [animation-delay:0.3s]">
             Ampla variedade de materiais naturais e industrializados para transformar seus ambientes. Na Marmoraria Ramos, nosso compromisso é com a sua satisfação.
           </p>
         </div>
-        <div className="mt-8 animate-fade-in-up [animation-delay:0.8s]">
+        <div className="mt-8 animate-fade-in-up [animation-delay:0.4s]">
           <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90 transform hover:scale-105 transition-transform duration-300">
             <a href="#contato">SOLICITAR ORÇAMENTO</a>
           </Button>
@@ -67,7 +67,7 @@ export default function HeroSection() {
           }
         }
         .animate-fade-in-up {
-          animation: fadeInUp 0.6s ease-out forwards;
+          animation: fadeInUp 0.5s ease-out forwards;
           opacity: 0;
         }
 
@@ -80,7 +80,7 @@ export default function HeroSection() {
           }
         }
         .animate-logo-fade-in {
-          animation: fadeIn 1s ease-out forwards;
+          animation: fadeIn 0.8s ease-out forwards;
           opacity: 0;
         }
 

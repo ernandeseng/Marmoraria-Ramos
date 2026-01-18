@@ -51,7 +51,7 @@ export default function ServicesSection() {
         </AnimateWrapper>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
-            <AnimateWrapper key={service.title} delay={`${index * 100}ms`}>
+            <AnimateWrapper key={service.title} delay={`${index * 50}ms`}>
               <Card className="text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-2 bg-card">
                 <CardHeader className="flex flex-col items-center">
                   <div className="mb-4 p-4 bg-accent/10 rounded-full">
