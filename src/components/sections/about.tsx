@@ -31,7 +31,7 @@ export default function AboutSection() {
               )}
             </div>
           </AnimateWrapper>
-          <AnimateWrapper delay="200ms">
+          <AnimateWrapper delay="100ms">
             <div>
               <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
                 Transforme Seus Ambientes com Qualidade e Sofisticação

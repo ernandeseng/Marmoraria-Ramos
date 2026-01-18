@@ -38,7 +38,7 @@ export default function BrandsSlider() {
             Trabalhamos apenas com fornecedores renomados para garantir a excelência e durabilidade em cada projeto.
           </p>
         </AnimateWrapper>
-        <AnimateWrapper className="mt-12" delay="150ms">
+        <AnimateWrapper className="mt-12" delay="100ms">
            <LogoCloud logos={logos} />
         </AnimateWrapper>
       </div>

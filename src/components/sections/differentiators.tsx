@@ -28,7 +28,7 @@ export default function DifferentiatorsSection() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
-            <AnimateWrapper key={item.title} delay={`${index * 150}ms`}>
+            <AnimateWrapper key={item.title} delay={`${index * 100}ms`}>
               <Card className="text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
                 <CardHeader className="flex flex-col items-center">
                   <div className="mb-4">{item.icon}</div>

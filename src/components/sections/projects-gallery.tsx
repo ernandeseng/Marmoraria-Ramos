@@ -45,7 +45,7 @@ export default function ProjectsGallery() {
         
         <div className="mt-12 columns-2 md:columns-3 xl:columns-4 gap-4 space-y-4">
           {projects.map((project, index) => (
-            <AnimateWrapper key={`${project.id}-${index}`}>
+            <AnimateWrapper key={`${project.id}-${index}`} delay={`${index * 50}ms`}>
               {project.type === 'video' ? (
                 <div className="relative overflow-hidden rounded-lg shadow-md group">
                   <video

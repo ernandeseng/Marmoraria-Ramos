@@ -50,7 +50,7 @@ export default function TestimonialsSection() {
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">O Que Nossos Clientes Dizem</h2>
         </AnimateWrapper>
 
-        <AnimateWrapper className="mt-12" delay="150ms">
+        <AnimateWrapper className="mt-12" delay="100ms">
           <Carousel
             opts={{ align: "start", loop: true }}
             className="w-full max-w-4xl mx-auto"

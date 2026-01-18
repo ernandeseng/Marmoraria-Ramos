@@ -28,7 +28,7 @@ export default function StatsSection() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
           {stats.map((stat, index) => (
-            <AnimateWrapper key={stat.label} delay={`${index * 150}ms`}>
+            <AnimateWrapper key={stat.label} delay={`${index * 100}ms`}>
               <div className="flex flex-col items-center">
                 {stat.icon}
                 <div className="mt-4 font-headline text-4xl lg:text-5xl font-bold text-white">

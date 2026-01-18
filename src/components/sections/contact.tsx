@@ -38,7 +38,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
         </AnimateWrapper>
 
         <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-          <AnimateWrapper delay="150ms">
+          <AnimateWrapper delay="100ms">
             <div className="bg-card p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center h-full">
               <h3 className="font-headline text-2xl font-semibold text-primary mb-4">Pronto para Começar?</h3>
               <p className="text-muted-foreground mb-8 max-w-sm">
@@ -53,7 +53,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
             </div>
           </AnimateWrapper>
 
-          <AnimateWrapper delay="300ms">
+          <AnimateWrapper delay="200ms">
             <div className="space-y-8">
               {contactDetails.map(detail => (
                 <div key={detail.title} className="flex items-start gap-4">
@@ -86,7 +86,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
             </div>
           </AnimateWrapper>
         </div>
-        <AnimateWrapper className="mt-16" delay="450ms">
+        <AnimateWrapper className="mt-16" delay="300ms">
           <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md">
             <Map />
           </div>

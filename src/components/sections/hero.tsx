@@ -59,7 +59,7 @@ export default function HeroSection() {
         @keyframes fadeInUp {
           from {
             opacity: 0;
-            transform: translateY(20px);
+            transform: translateY(10px);
           }
           to {
             opacity: 1;
@@ -67,7 +67,7 @@ export default function HeroSection() {
           }
         }
         .animate-fade-in-up {
-          animation: fadeInUp 0.8s ease-out forwards;
+          animation: fadeInUp 0.6s ease-out forwards;
           opacity: 0;
         }
 
@@ -93,7 +93,7 @@ export default function HeroSection() {
           }
         }
         .animate-logo-float {
-          animation: logo-float 4s ease-in-out infinite;
+          animation: logo-float 5s ease-in-out infinite;
         }
       `}</style>
     </section>
