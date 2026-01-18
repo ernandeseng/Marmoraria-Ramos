@@ -16,14 +16,31 @@ export default function WhatsAppFloatButton({ phoneNumber }: WhatsAppFloatButton
   const whatsappLink = `https://wa.me/${phoneNumber.replace(/\D/g, '')}?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.`;
 
   return (
-    <a
-      href={whatsappLink}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Contactar via WhatsApp"
-      className="fixed bottom-6 right-6 z-40 w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-lg transform hover:scale-110 transition-transform duration-300"
-    >
-      <WhatsAppIcon className="w-8 h-8" />
-    </a>
+    <>
+      <a
+        href={whatsappLink}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar via WhatsApp"
+        className="fixed bottom-5 right-5 z-[9999] w-[60px] h-[60px] bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-lg transform hover:scale-110 transition-transform duration-300 animate-pulse-whatsapp"
+      >
+        <WhatsAppIcon className="w-[30px] h-[30px]" />
+      </a>
+      <style jsx>{`
+        @keyframes pulse {
+          0%, 100% {
+            transform: scale(1);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+          }
+          50% {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+          }
+        }
+        .animate-pulse-whatsapp {
+          animation: pulse 2s infinite;
+        }
+      `}</style>
+    </>
   );
 }

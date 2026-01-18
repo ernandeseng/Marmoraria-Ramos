@@ -37,16 +37,15 @@ export default function Footer() {
 
   return (
     <footer className="bg-primary text-primary-foreground">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center sm:text-left">
+      <div className="container mx-auto px-5 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center md:text-left">
           
-          {/* Column 1: Logo, Description, Social */}
-          <div className="flex flex-col items-center sm:items-start space-y-6 sm:col-span-2 lg:col-span-1">
-            <Logo className="h-auto w-[180px] text-accent" />
+          <div className="flex flex-col items-center md:items-start space-y-6">
+            <Logo className="h-auto w-[140px] text-accent" />
             <p className="text-sm text-primary-foreground/70 max-w-xs">
               Especialistas em transformar ambientes com a beleza e durabilidade de pedras nobres.
             </p>
-            <div className="flex justify-center sm:justify-start">
+            <div className="flex justify-center md:justify-start">
               {socialLinks.map(social => (
                 <a 
                   key={social.label} 
@@ -62,13 +61,12 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Column 2: Quick Links */}
-          <div className="flex flex-col items-center sm:items-start">
+          <div className="flex flex-col items-center md:items-start">
             <h4 className="font-headline font-semibold tracking-wider uppercase text-primary-foreground/90">Navegação</h4>
             <ul className="mt-4 space-y-3">
               {quickLinks.map(link => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors">
+                  <Link href={link.href} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors min-h-[44px] flex items-center">
                     {link.label}
                   </Link>
                 </li>
@@ -76,27 +74,25 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3: Contact */}
-          <div className="flex flex-col items-center sm:items-start">
+          <div className="flex flex-col items-center md:items-start">
             <h4 className="font-headline font-semibold tracking-wider uppercase text-primary-foreground/90">Contato</h4>
             <ul className="mt-4 space-y-4 text-sm text-primary-foreground/70">
-              <li className="flex items-start justify-center sm:justify-start gap-3">
+              <li className="flex items-start justify-center md:justify-start gap-3">
                 <MapPin className="h-4 w-4 mt-1 flex-shrink-0 text-accent" />
                 <span className="max-w-xs">{contactInfo.address}</span>
               </li>
-              <li className="flex items-center justify-center sm:justify-start gap-3">
+              <li className="flex items-center justify-center md:justify-start gap-3">
                 <Phone className="h-4 w-4 flex-shrink-0 text-accent" />
-                <a href={contactInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">{contactInfo.phone}</a>
+                <a href={contactInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors min-h-[44px] flex items-center">{contactInfo.phone}</a>
               </li>
             </ul>
           </div>
           
-          {/* Column 4: Opening Hours */}
-           <div className="flex flex-col items-center sm:items-start">
+           <div className="flex flex-col items-center md:items-start">
             <h4 className="font-headline font-semibold tracking-wider uppercase text-primary-foreground/90">Horário</h4>
             <ul className="mt-4 space-y-3 text-sm text-primary-foreground/70">
               {openingHours.map((line, index) => (
-                 <li key={index} className="flex items-center justify-center sm:justify-start gap-3">
+                 <li key={index} className="flex items-center justify-center md:justify-start gap-3">
                    <Clock className="h-4 w-4 flex-shrink-0 text-accent" />
                    <span>{line}</span>
                  </li>
@@ -107,7 +103,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-primary-foreground/10 py-4">
-        <div className="container mx-auto px-4 text-center text-xs text-primary-foreground/50">
+        <div className="container mx-auto px-5 text-center text-xs text-primary-foreground/50">
           {year !== null ? (
             <p>&copy; {year} Marmoraria Ramos - Todos os direitos reservados.</p>
           ) : (

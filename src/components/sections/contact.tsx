@@ -44,7 +44,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
               <p className="text-muted-foreground mb-8 max-w-sm">
                 Clique no botão abaixo para falar conosco diretamente no WhatsApp e solicitar seu orçamento sem compromisso.
               </p>
-              <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transform hover:scale-105 transition-transform duration-300">
+              <Button asChild size="lg" className="h-[55px] text-lg bg-accent text-accent-foreground hover:bg-accent/90 transform hover:scale-105 transition-transform duration-300">
                 <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="flex items-center">
                   <Phone className="mr-2 h-5 w-5" />
                   Iniciar Conversa no WhatsApp
@@ -78,7 +78,7 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
           </AnimateWrapper>
         </div>
         <AnimateWrapper className="mt-16" delay="150ms">
-          <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md">
+          <div className="h-[300px] lg:aspect-video w-full overflow-hidden rounded-lg shadow-md">
             <Map />
           </div>
         </AnimateWrapper>

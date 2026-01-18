@@ -4,6 +4,12 @@ import Image from 'next/image';
 import { Card, CardContent } from "@/components/ui/card";
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import AnimateWrapper from '@/components/animate-wrapper';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 const materialsData = [
   {
@@ -55,15 +61,15 @@ const materialsData = [
 
 function MaterialGrid({ items }: { items: { id: string; name: string }[] }) {
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6">
+    <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6">
       {items.map((material, index) => {
         const image = PlaceHolderImages.find(p => p.id === material.id);
         if (!image) return null;
         return (
-          <AnimateWrapper key={material.id} delay={`${index * 50}ms`}>
+          <AnimateWrapper key={material.id} delay={`${index * 30}ms`}>
             <Card className="overflow-hidden group transition-all duration-300 hover:shadow-xl hover:-translate-y-1 rounded-lg">
               <CardContent className="p-0">
-                <div className="aspect-square relative">
+                <div className="aspect-[3/4] relative">
                   <Image
                     src={image.imageUrl}
                     alt={material.name}
@@ -71,8 +77,8 @@ function MaterialGrid({ items }: { items: { id: string; name: string }[] }) {
                     className="object-cover transition-transform duration-300 group-hover:scale-105"
                     data-ai-hint={image.imageHint}
                   />
-                   <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span className="text-white text-center font-semibold text-sm p-2">{material.name}</span>
+                   <div className="absolute inset-x-0 bottom-0 bg-black/50 p-2 text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <span className="text-white font-semibold text-sm">{material.name}</span>
                   </div>
                 </div>
               </CardContent>
@@ -88,26 +94,30 @@ export default function MaterialsCatalog() {
   return (
     <section id="catalogo" className="py-20 lg:py-32 bg-secondary">
       <div className="container mx-auto px-4">
-        <AnimateWrapper className="text-left mb-16">
+        <AnimateWrapper className="text-left mb-12">
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">Nosso Catálogo</h2>
           <p className="mt-4 max-w-3xl text-muted-foreground">
             As rochas da Marmoraria Ramos são de qualidade excepcional. Confira nosso catálogo e faça a sua escolha. Deixe-nos proporcionar a você conforto e requinte.
           </p>
         </AnimateWrapper>
 
-        <div className="space-y-20">
+        <Accordion type="single" collapsible defaultValue={materialsData[0].category} className="w-full space-y-6">
           {materialsData.map((materialCategory) => (
-            <AnimateWrapper key={materialCategory.category}>
-              <div>
-                <h3 className="font-headline text-2xl md:text-3xl font-semibold text-primary">{materialCategory.category}</h3>
-                <p className="mt-2 max-w-3xl text-muted-foreground">{materialCategory.description}</p>
-                <div className="mt-8">
-                  <MaterialGrid items={materialCategory.items} />
-                </div>
-              </div>
-            </AnimateWrapper>
+            <AccordionItem value={materialCategory.category} key={materialCategory.category} className="border rounded-lg bg-card overflow-hidden">
+              <AnimateWrapper>
+                <AccordionTrigger className="font-headline text-xl md:text-2xl font-semibold text-primary hover:no-underline p-6">
+                  {materialCategory.category}
+                </AccordionTrigger>
+                <AccordionContent className="px-6 pb-6">
+                  <p className="max-w-3xl text-muted-foreground">{materialCategory.description}</p>
+                  <div className="mt-8">
+                    <MaterialGrid items={materialCategory.items} />
+                  </div>
+                </AccordionContent>
+              </AnimateWrapper>
+            </AccordionItem>
           ))}
-        </div>
+        </Accordion>
       </div>
     </section>
   );

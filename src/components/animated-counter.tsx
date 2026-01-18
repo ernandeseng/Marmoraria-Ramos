@@ -7,7 +7,7 @@ type AnimatedCounterProps = {
   duration?: number;
 };
 
-export default function AnimatedCounter({ to, duration = 1200 }: AnimatedCounterProps) {
+export default function AnimatedCounter({ to, duration = 800 }: AnimatedCounterProps) {
   const [count, setCount] = useState(0);
   const ref = useRef<HTMLSpanElement>(null);
   const animationFrameId = useRef<number>();

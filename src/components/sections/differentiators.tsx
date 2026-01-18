@@ -8,17 +8,17 @@ import { BackgroundGradient } from '@/components/ui/background-gradient';
 
 const differentiators = [
   {
-    icon: <Gem className="h-10 w-10 text-accent" />,
+    icon: <Gem className="h-12 w-12 text-accent" />,
     title: 'Materiais de Alta Qualidade',
     description: 'Trabalhamos com uma seleção premium de pedras nacionais e importadas, garantindo durabilidade e acabamento impecável.',
   },
   {
-    icon: <Scaling className="h-10 w-10 text-accent" />,
+    icon: <Scaling className="h-12 w-12 text-accent" />,
     title: 'Soluções Personalizadas',
     description: 'Desenvolvemos projetos sob medida para atender às suas necessidades, transformando suas ideias em realidade com precisão.',
   },
   {
-    icon: <Palette className="h-10 w-10 text-accent" />,
+    icon: <Palette className="h-12 w-12 text-accent" />,
     title: 'Grande Variedade',
     description: 'Oferecemos um amplo catálogo de mármores, granitos e quartzos em diversas cores e padrões para todos os estilos de ambiente.',
   },
@@ -30,14 +30,14 @@ export default function DifferentiatorsSection() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
-            <AnimateWrapper key={item.title} delay={`${index * 50}ms`}>
+            <AnimateWrapper key={item.title} delay={`${index * 30}ms`}>
               <BackgroundGradient containerClassName="rounded-lg h-full">
-                <Card className="text-center h-full bg-card border-0">
-                  <CardHeader className="flex flex-col items-center">
+                <Card className="text-center h-full bg-card border-0 px-5 py-8">
+                  <CardHeader className="flex flex-col items-center p-0">
                     <div className="mb-4">{item.icon}</div>
                     <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
                   </CardHeader>
-                  <CardContent>
+                  <CardContent className="p-0 mt-4">
                     <p className="text-muted-foreground">{item.description}</p>
                   </CardContent>
                 </Card>

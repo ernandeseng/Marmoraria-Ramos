@@ -35,7 +35,8 @@ export default function BackToTopButton() {
       size="icon"
       onClick={scrollToTop}
       className={cn(
-        'fixed bottom-24 right-6 z-40 w-12 h-12 rounded-full shadow-lg transition-opacity duration-300',
+        'fixed bottom-[90px] right-5 z-40 transition-opacity duration-300',
+        'w-[50px] h-[50px] rounded-full shadow-lg',
         isVisible ? 'opacity-100' : 'opacity-0 pointer-events-none'
       )}
       aria-label="Voltar ao topo"

@@ -18,19 +18,6 @@ export default function AboutSection() {
     <section id="sobre" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <AnimateWrapper>
-            <div className="relative aspect-square lg:aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
-              {aboutImage && (
-                <Image
-                  src={aboutImage.imageUrl}
-                  alt={aboutImage.description}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={aboutImage.imageHint}
-                />
-              )}
-            </div>
-          </AnimateWrapper>
           <AnimateWrapper delay="100ms">
             <div>
               <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
@@ -47,6 +34,19 @@ export default function AboutSection() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </AnimateWrapper>
+          <AnimateWrapper>
+            <div className="relative aspect-square lg:aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
+              {aboutImage && (
+                <Image
+                  src={aboutImage.imageUrl}
+                  alt={aboutImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={aboutImage.imageHint}
+                />
+              )}
             </div>
           </AnimateWrapper>
         </div>

@@ -52,18 +52,18 @@ export default function ProjectsGallery() {
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary text-center">Nossos Projetos</h2>
         </AnimateWrapper>
         
-        <div className="mt-12 columns-2 md:columns-3 xl:columns-4 gap-4 space-y-4">
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
           {projects.map((project, index) => (
-            <AnimateWrapper key={`${project.id}-${index}`} delay={`${index * 50}ms`}>
+            <AnimateWrapper key={`${project.id}-${index}`} delay={`${index * 30}ms`}>
               {project.type === 'video' ? (
-                <div className="relative overflow-hidden rounded-lg shadow-md">
+                <div className="relative overflow-hidden rounded-lg shadow-md aspect-square">
                   <video
                     ref={(el) => videoRefs.current.set(project.id, el)}
                     src={project.src}
                     poster={project.poster}
                     controls
                     playsInline
-                    className="w-full h-auto object-cover"
+                    className="w-full h-full object-cover"
                     aria-label={project.alt}
                     onPlay={() => handleVideoPlay(project.id)}
                   >
@@ -72,15 +72,15 @@ export default function ProjectsGallery() {
                 </div>
               ) : (
                 <div
-                  className="relative overflow-hidden rounded-lg shadow-md cursor-pointer group"
+                  className="relative overflow-hidden rounded-lg shadow-md cursor-pointer group aspect-square"
                   onClick={() => project.src && setLightboxImage(project.src)}
                 >
                   <Image
                     src={project.src}
                     alt={project.alt}
-                    width={600}
-                    height={800}
-                    className="w-full h-auto object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
+                    fill
+                    sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                    className="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
                     data-ai-hint={project.hint}
                   />
                   <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
