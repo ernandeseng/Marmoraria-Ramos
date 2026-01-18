@@ -15,16 +15,10 @@ const materialsData = [
         { id: 'granite-preto-sao-gabriel', name: 'Preto São Gabriel' },
         { id: 'granite-preto-absoluto', name: 'Preto Absoluto' },
         { id: 'granite-preto-via-lactea', name: 'Preto Via Láctea' },
-        { id: 'granite-branco-dallas', name: 'Branco Dallas' },
         { id: 'granite-branco-siena', name: 'Branco Siena' },
-        { id: 'granite-cinza-corumba', name: 'Cinza Corumbá' },
         { id: 'granite-marrom-absoluto', name: 'Marrom Absoluto' },
         { id: 'granite-branco-itaunas', name: 'Branco Itaunas' },
-        { id: 'granite-cinza-andorinha', name: 'Cinza Andorinha' },
-        { id: 'granite-amarelo-icarai', name: 'Amarelo Icaraí' },
-        { id: 'granite-azul-bahia', name: 'Azul Bahia' },
         { id: 'granite-cinza-castelo', name: 'Cinza Castelo' },
-        { id: 'granite-amarelo-ornamental', name: 'Amarelo Ornamental' },
     ]
   },
   {
@@ -35,7 +29,6 @@ const materialsData = [
         { id: 'limestone-cinza', name: 'Cinza' },
         { id: 'limestone-branco', name: 'Branco' },
         { id: 'limestone-creme', name: 'Creme' },
-        { id: 'limestone-rose', name: 'Rose' },
         { id: 'limestone-grafite', name: 'Grafite' },
     ]
   },
@@ -44,17 +37,13 @@ const materialsData = [
     description: 'Famosos por sua beleza clássica e atemporal, os mármores oferecem sofisticação e luxo, ideais para bancadas, pisos e revestimentos.',
     items: [
         { id: 'marble-carrara', name: 'Carrara' },
-        { id: 'marble-calacatta', name: 'Calacatta' },
         { id: 'marble-branco-parana', name: 'Branco Paraná' },
         { id: 'marble-crema-marfil', name: 'Crema Marfil' },
         { id: 'marble-nero-marquina', name: 'Nero Marquina' },
-        { id: 'marble-travertino', name: 'Travertino' },
         { id: 'marble-cinza-prime', name: 'Cinza Prime' },
         { id: 'marble-marrom-imperador', name: 'Marrom Imperador' },
         { id: 'marble-branco-espirito-santo', name: 'Branco Espírito Santo' },
         { id: 'marble-bege-bahia', name: 'Bege Bahia' },
-        { id: 'marble-botticino', name: 'Botticino' },
-        { id: 'marble-rosso-verona', name: 'Rosso Verona' },
     ]
   },
   {
@@ -62,9 +51,7 @@ const materialsData = [
     description: 'Combinando a beleza da pedra natural com a tecnologia, os quartzos são extremamente resistentes a manchas e riscos, oferecendo uma vasta gama de cores e padrões consistentes.',
     items: [
       { id: 'quartz-branco-absoluto', name: 'Branco Absoluto' },
-      { id: 'quartz-cinza-stellar', name: 'Cinza Stellar' },
       { id: 'quartz-calacatta-unique', name: 'Calacatta Unique' },
-      { id: 'quartz-preto-stellar', name: 'Preto Stellar' },
     ]
   }
 ];
