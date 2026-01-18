@@ -10,6 +10,7 @@ import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 import WhatsAppFloatButton from '@/components/whatsapp-float-button';
 import BackToTopButton from '@/components/back-to-top-button';
+import BrandsSlider from '@/components/sections/brands-slider';
 
 export default function Home() {
   const whatsappNumber = "5517999999999"; // Replace with your actual WhatsApp number
@@ -23,6 +24,7 @@ export default function Home() {
         <AboutSection />
         <StatsSection />
         <ProjectsGallery />
+        <BrandsSlider />
         <MaterialsCatalog />
         <TestimonialsSection />
         <ContactSection whatsappNumber={whatsappNumber} />

@@ -1,7 +1,40 @@
-import { InfiniteSlider } from '@/components/ui/infinite-slider';
+import { LogoCloud } from "@/components/ui/logo-cloud-4";
 import AnimateWrapper from '@/components/animate-wrapper';
 
-const brands = ["DEKTON", "SILESTONE", "COMPAC", "TECHNISTONE", "CAESARSTONE", "NEOLITH", "QUARTZO", "PRYSM"];
+const logos = [
+  {
+    src: "https://svgl.app/library/nvidia-wordmark-light.svg",
+    alt: "Nvidia Logo",
+  },
+  {
+    src: "https://svgl.app/library/supabase_wordmark_light.svg",
+    alt: "Supabase Logo",
+  },
+  {
+    src: "https://svgl.app/library/openai_wordmark_light.svg",
+    alt: "OpenAI Logo",
+  },
+  {
+    src: "https://svgl.app/library/turso-wordmark-light.svg",
+    alt: "Turso Logo",
+  },
+  {
+    src: "https://svgl.app/library/vercel_wordmark.svg",
+    alt: "Vercel Logo",
+  },
+  {
+    src: "https://svgl.app/library/github_wordmark_light.svg",
+    alt: "GitHub Logo",
+  },
+  {
+    src: "https://svgl.app/library/claude-ai-wordmark-icon_light.svg",
+    alt: "Claude AI Logo",
+  },
+  {
+    src: "https://svgl.app/library/clerk-wordmark-light.svg",
+    alt: "Clerk Logo",
+  },
+];
 
 export default function BrandsSlider() {
   return (
@@ -15,20 +48,10 @@ export default function BrandsSlider() {
             Trabalhamos apenas com fornecedores renomados para garantir a excelência e durabilidade em cada projeto.
           </p>
         </AnimateWrapper>
+        <AnimateWrapper className="mt-12" delay="150ms">
+          <LogoCloud logos={logos} />
+        </AnimateWrapper>
       </div>
-      <AnimateWrapper className="mt-12" delay="150ms">
-        <div className="relative">
-          <InfiniteSlider gap={60} duration={50} reverse>
-              {brands.map((brand, index) => (
-                  <div key={index} className="flex items-center justify-center h-24">
-                      <span className="text-3xl font-bold text-muted-foreground/50 tracking-widest uppercase">{brand}</span>
-                  </div>
-              ))}
-          </InfiniteSlider>
-          <div className="absolute inset-y-0 left-0 w-1/5 bg-gradient-to-r from-background to-transparent pointer-events-none"></div>
-          <div className="absolute inset-y-0 right-0 w-1/5 bg-gradient-to-l from-background to-transparent pointer-events-none"></div>
-        </div>
-      </AnimateWrapper>
     </section>
   );
 }
