@@ -21,14 +21,17 @@ export default function HeroSection() {
       )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex flex-col items-center p-4">
-        <div className="mb-[30px]">
+        <div className="mb-[30px] animate-fade-in-up">
+          <div className="animate-logo-float">
             <Image
                 src="https://i.imgur.com/0lDQob8.jpeg"
                 alt="Marmoraria Ramos Logo"
-                width={200}
-                height={191}
+                width={240}
+                height={229}
                 priority
+                className="drop-shadow-2xl"
             />
+          </div>
         </div>
         <div className="overflow-hidden">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight animate-fade-in-up [animation-delay:0.2s]">
@@ -65,6 +68,17 @@ export default function HeroSection() {
         .animate-fade-in-up {
           animation: fadeInUp 0.8s ease-out forwards;
           opacity: 0;
+        }
+        @keyframes logo-float {
+          0%, 100% {
+            transform: translateY(0px);
+          }
+          50% {
+            transform: translateY(-12px);
+          }
+        }
+        .animate-logo-float {
+          animation: logo-float 4s ease-in-out infinite;
         }
       `}</style>
     </section>
