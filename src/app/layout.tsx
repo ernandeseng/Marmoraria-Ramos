@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" style={{ WebkitTextSizeAdjust: '100%' }}>
+    <html lang="pt-BR">
       <body className="font-body antialiased">
         {children}
         <Toaster />
