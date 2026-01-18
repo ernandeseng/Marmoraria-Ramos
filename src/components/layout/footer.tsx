@@ -41,7 +41,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center md:text-left">
           
           <div className="flex flex-col items-center md:items-start space-y-6">
-            <Logo className="h-auto w-[140px] text-accent" />
+            <Logo className="h-auto w-[140px] text-accent font-headline" />
             <p className="text-sm text-primary-foreground/70 max-w-xs">
               Especialistas em transformar ambientes com a beleza e durabilidade de pedras nobres.
             </p>

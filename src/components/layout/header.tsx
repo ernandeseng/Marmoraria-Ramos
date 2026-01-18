@@ -30,7 +30,7 @@ export default function Header() {
       <div className="md:hidden fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <Link href="#home" className="h-8">
-              <Logo className="h-full w-auto text-primary" />
+              <Logo className="h-full w-auto text-primary font-headline" />
           </Link>
           
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
@@ -45,7 +45,7 @@ export default function Header() {
                 <div className="flex justify-between items-center p-4 border-b">
                    <SheetClose asChild>
                       <Link href="#home">
-                          <Logo className="h-8 w-auto text-primary" />
+                          <Logo className="h-8 w-auto text-primary font-headline" />
                       </Link>
                    </SheetClose>
                    <SheetClose asChild>
