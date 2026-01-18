@@ -14,9 +14,7 @@ const quickLinks = [
 ];
 
 const socialLinks = [
-  { href: "https://instagram.com", icon: Instagram, label: "Instagram" },
-  { href: "https://facebook.com", icon: Facebook, label: "Facebook" },
-  { href: "https://youtube.com", icon: Youtube, label: "YouTube" },
+  { href: "https://www.instagram.com/marmoraria.ramos1/", icon: Instagram, label: "Instagram" },
 ];
 
 const contactInfo = {
@@ -46,11 +44,11 @@ export default function Footer() {
           
           {/* Column 1: Logo, Description, Social */}
           <div className="flex flex-col items-center sm:items-start space-y-6 sm:col-span-2 lg:col-span-1">
-            <Logo className="h-9 w-auto text-accent" />
+            <Logo className="h-auto w-[180px] text-accent" />
             <p className="text-sm text-primary-foreground/70 max-w-xs">
               Especialistas em transformar ambientes com a beleza e durabilidade de pedras nobres.
             </p>
-            <div className="flex justify-center sm:justify-start space-x-4">
+            <div className="flex justify-center sm:justify-start">
               {socialLinks.map(social => (
                 <a 
                   key={social.label} 
@@ -58,9 +56,9 @@ export default function Footer() {
                   target="_blank" 
                   rel="noopener noreferrer" 
                   aria-label={social.label}
-                  className="text-primary-foreground/70 hover:text-accent transition-colors duration-300"
+                  className="p-2 rounded-full text-primary-foreground/70 bg-primary-foreground/10 hover:bg-accent hover:text-accent-foreground transition-all duration-300 transform hover:scale-110"
                 >
-                  <social.icon className="h-5 w-5" />
+                  <social.icon className="h-6 w-6" />
                 </a>
               ))}
             </div>
