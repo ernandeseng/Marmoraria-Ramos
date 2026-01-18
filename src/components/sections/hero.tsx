@@ -23,14 +23,15 @@ export default function HeroSection() {
       <div className="relative z-10 flex flex-col items-center p-4">
         <div className="mt-16 mb-10 animate-logo-fade-in">
           <div className="animate-logo-float">
-            <Image
-                src="https://i.imgur.com/0lDQob8.jpeg"
-                alt="Marmoraria Ramos Logo"
-                width={300}
-                height={287}
-                priority
-                className="w-[200px] md:w-[300px] h-auto drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]"
-            />
+            <div className="relative w-[200px] h-[200px] md:w-[300px] md:h-[300px] rounded-full overflow-hidden drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]">
+                <Image
+                    src="https://i.imgur.com/0lDQob8.jpeg"
+                    alt="Marmoraria Ramos Logo"
+                    fill
+                    priority
+                    className="object-contain"
+                />
+            </div>
           </div>
         </div>
         <div className="overflow-hidden">
