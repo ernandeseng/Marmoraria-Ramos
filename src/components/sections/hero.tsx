@@ -23,7 +23,7 @@ export default function HeroSection() {
       <div className="relative z-10 flex flex-col items-center p-4">
         <div className="mb-[30px]">
             <Image
-                src="/logo.png"
+                src="https://i.imgur.com/0lDQob8.jpeg"
                 alt="Marmoraria Ramos Logo"
                 width={200}
                 height={191}

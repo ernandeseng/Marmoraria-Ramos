@@ -21,7 +21,7 @@ export default function Header() {
       {!isMobile && (
            <div className="fixed top-6 left-6 z-50">
               <Image
-                  src="/logo.png"
+                  src="https://i.imgur.com/0lDQob8.jpeg"
                   alt="Marmoraria Ramos Logo"
                   width={150}
                   height={143} 
