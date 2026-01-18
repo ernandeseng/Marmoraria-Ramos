@@ -11,8 +11,15 @@ export default function AnimatedCounter({ to, duration = 2000 }: AnimatedCounter
   const [count, setCount] = useState(0);
   const ref = useRef<HTMLSpanElement>(null);
   const animationFrameId = useRef<number>();
+  const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  useEffect(() => {
+    if (!isClient) return;
+    
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -44,7 +51,7 @@ export default function AnimatedCounter({ to, duration = 2000 }: AnimatedCounter
       }
       observer.disconnect();
     };
-  }, [to, duration]);
+  }, [to, duration, isClient]);
 
-  return <span ref={ref}>{count.toLocaleString('pt-BR')}</span>;
+  return <span ref={ref}>{isClient ? count.toLocaleString('pt-BR') : count}</span>;
 }
