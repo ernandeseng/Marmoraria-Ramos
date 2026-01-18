@@ -42,10 +42,10 @@ export default function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground">
       <div className="container mx-auto px-4 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 text-center sm:text-left">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center sm:text-left">
           
           {/* Column 1: Logo, Description, Social */}
-          <div className="flex flex-col items-center sm:items-start space-y-6">
+          <div className="flex flex-col items-center sm:items-start space-y-6 sm:col-span-2 lg:col-span-1">
             <Logo className="h-9 w-auto text-accent" />
             <p className="text-sm text-primary-foreground/70 max-w-xs">
               Especialistas em transformar ambientes com a beleza e durabilidade de pedras nobres.
