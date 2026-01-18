@@ -2,23 +2,23 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import AnimateWrapper from '@/components/animate-wrapper';
 
 const projects = [
-  { id: 'project-kitchen-1', category: 'Cozinhas', src: PlaceHolderImages.find(p => p.id === 'project-kitchen-1')?.imageUrl!, alt: 'Cozinha moderna com ilha de mármore', hint: 'modern kitchen' },
-  { id: 'project-bathroom-1', category: 'Banheiros', src: PlaceHolderImages.find(p => p.id === 'project-bathroom-1')?.imageUrl!, alt: 'Banheiro com pia de granito', hint: 'marble bathroom' },
-  { id: 'project-exterior-1', category: 'Áreas Externas', src: PlaceHolderImages.find(p => p.id === 'project-exterior-1')?.imageUrl!, alt: 'Borda de piscina em pedra', hint: 'poolside granite' },
-  { id: 'project-details-1', category: 'Detalhes', src: PlaceHolderImages.find(p => p.id === 'project-details-1')?.imageUrl!, alt: 'Detalhe de acabamento em mármore', hint: 'marble detail' },
-  { id: 'project-kitchen-2', category: 'Cozinhas', src: PlaceHolderImages.find(p => p.id === 'project-kitchen-2')?.imageUrl!, alt: 'Bancada de granito em cozinha', hint: 'granite countertop' },
-  { id: 'project-bathroom-2', category: 'Banheiros', src: PlaceHolderImages.find(p => p.id === 'project-bathroom-2')?.imageUrl!, alt: 'Banheiro elegante com detalhes em pedra', hint: 'elegant bathroom' },
-  { id: 'project-exterior-2', category: 'Áreas Externas', src: PlaceHolderImages.find(p => p.id === 'project-exterior-2')?.imageUrl!, alt: 'Área gourmet com bancada de pedra', hint: 'outdoor kitchen' },
-  { id: 'project-details-2', category: 'Detalhes', src: PlaceHolderImages.find(p => p.id === 'project-details-2')?.imageUrl!, alt: 'Textura de pedra natural', hint: 'stone texture' },
-  { id: 'project-kitchen-3', category: 'Cozinhas', src: PlaceHolderImages.find(p => p.id === 'project-kitchen-3')?.imageUrl!, alt: 'Cozinha de luxo', hint: 'luxury kitchen' },
-  { id: 'project-bathroom-3', category: 'Banheiros', src: PlaceHolderImages.find(p => p.id === 'project-bathroom-3')?.imageUrl!, alt: 'Pia moderna em banheiro', hint: 'modern sink' },
-  { id: 'project-kitchen-4', category: 'Cozinhas', src: PlaceHolderImages.find(p => p.id === 'project-kitchen-4')?.imageUrl!, alt: 'Mármore escuro em cozinha', hint: 'dark marble' },
-  { id: 'project-bathroom-4', category: 'Banheiros', src: PlaceHolderImages.find(p => p.id === 'project-bathroom-4')?.imageUrl!, alt: 'Banheiro minimalista', hint: 'minimalist bathroom' },
+  { id: 'project-1', src: 'https://i.imgur.com/uBv1SUg.jpeg', alt: 'Projeto de marmoraria 1', hint: 'marble project' },
+  { id: 'project-2', src: 'https://i.imgur.com/6xHvyGU.jpeg', alt: 'Projeto de marmoraria 2', hint: 'granite project' },
+  { id: 'project-3', src: 'https://i.imgur.com/U9l4ALS.jpeg', alt: 'Projeto de marmoraria 3', hint: 'stone project' },
+  { id: 'project-4', src: 'https://i.imgur.com/38bZQIp.jpeg', alt: 'Projeto de marmoraria 4', hint: 'kitchen project' },
+  { id: 'project-5', src: 'https://i.imgur.com/O2d5TWW.jpeg', alt: 'Projeto de marmoraria 5', hint: 'bathroom project' },
+  { id: 'project-6', src: 'https://i.imgur.com/1QaJLvl.jpeg', alt: 'Projeto de marmoraria 6', hint: 'marble detail' },
+  { id: 'project-7', src: 'https://i.imgur.com/vv9fDRu.jpeg', alt: 'Projeto de marmoraria 7', hint: 'stone work' },
+  { id: 'project-8', src: 'https://i.imgur.com/vv9fDRu.jpeg', alt: 'Projeto de marmoraria 8', hint: 'stone work' },
+  { id: 'project-9', src: 'https://i.imgur.com/M6GQ8o8.jpeg', alt: 'Projeto de marmoraria 9', hint: 'custom countertop' },
+  { id: 'project-10', src: 'https://i.imgur.com/B56vXY8.jpeg', alt: 'Projeto de marmoraria 10', hint: 'marble floor' },
+  { id: 'project-11', src: 'https://i.imgur.com/J2ay9uu.jpeg', alt: 'Projeto de marmoraria 11', hint: 'granite stairs' },
+  { id: 'project-12', src: 'https://i.imgur.com/Fy0Tuam.jpeg', alt: 'Projeto de marmoraria 12', hint: 'outdoor stone' },
+  { id: 'project-13', src: 'https://i.imgur.com/cViZv2k.jpeg', alt: 'Projeto de marmoraria 13', hint: 'luxury bathroom' },
 ];
 
 export default function ProjectsGallery() {
@@ -32,8 +32,8 @@ export default function ProjectsGallery() {
         </AnimateWrapper>
         
         <div className="mt-12 columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4">
-          {projects.map((project) => (
-            <AnimateWrapper key={project.id}>
+          {projects.map((project, index) => (
+            <AnimateWrapper key={`${project.id}-${index}`}>
               <div
                 className="relative overflow-hidden rounded-lg shadow-md cursor-pointer group"
                 onClick={() => setLightboxImage(project.src)}
