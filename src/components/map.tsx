@@ -1,7 +1,7 @@
 'use client'
 
 export default function Map() {
-  const address = "Rua 9, nº 165, Polo Industrial, Colina - SP, 14773-058";
+  const address = "Rua 9, nº 165, Bairro Polo Industrial, Colina - SP, 14773-058";
   const mapUrl = `https://maps.google.com/maps?q=${encodeURIComponent(address)}&t=&z=17&ie=UTF8&iwloc=&output=embed`;
 
   return (

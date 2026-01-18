@@ -7,7 +7,7 @@ const contactDetails = [
   {
     icon: <MapPin className="h-6 w-6 text-accent" />,
     title: 'Endereço',
-    text: 'Rua 9, nº 165, Polo Industrial',
+    text: 'Rua 9, nº 165, Bairro Polo Industrial',
     subtext: 'Colina - SP, CEP: 14773-058',
   },
   {
