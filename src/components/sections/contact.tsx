@@ -35,9 +35,9 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
           </p>
         </AnimateWrapper>
 
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <AnimateWrapper delay="150ms">
-            <div className="bg-card p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center">
+            <div className="bg-card p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center h-full">
               <h3 className="font-headline text-2xl font-semibold text-primary mb-4">Pronto para Começar?</h3>
               <p className="text-muted-foreground mb-8 max-w-sm">
                 Clique no botão abaixo para falar conosco diretamente no WhatsApp e solicitar seu orçamento sem compromisso.
@@ -81,12 +81,14 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
                     </a>
                   </div>
                 </div>
-              <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md mt-8">
-                <Map />
-              </div>
             </div>
           </AnimateWrapper>
         </div>
+        <AnimateWrapper className="mt-16" delay="450ms">
+          <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md">
+            <Map />
+          </div>
+        </AnimateWrapper>
       </div>
     </section>
   );
