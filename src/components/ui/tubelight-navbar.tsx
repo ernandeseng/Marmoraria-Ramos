@@ -23,7 +23,7 @@ export function NavBar({ items, className }: NavBarProps) {
   return (
     <div
       className={cn(
-        "fixed bottom-6 sm:bottom-auto sm:top-6 left-0 right-0 z-50 flex justify-center",
+        "fixed top-6 left-0 right-0 z-50 flex justify-center",
         className,
       )}
     >
