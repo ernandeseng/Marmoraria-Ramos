@@ -54,6 +54,16 @@ const materialsData = [
         { id: 'marble-botticino', name: 'Botticino' },
         { id: 'marble-rosso-verona', name: 'Rosso Verona' },
     ]
+  },
+  {
+    category: 'Quartzos',
+    description: 'Combinando a beleza da pedra natural com a tecnologia, os quartzos são extremamente resistentes a manchas e riscos, oferecendo uma vasta gama de cores e padrões consistentes.',
+    items: [
+      { id: 'quartz-branco-absoluto', name: 'Branco Absoluto' },
+      { id: 'quartz-cinza-stellar', name: 'Cinza Stellar' },
+      { id: 'quartz-calacatta-unique', name: 'Calacatta Unique' },
+      { id: 'quartz-preto-stellar', name: 'Preto Stellar' },
+    ]
   }
 ];
 
