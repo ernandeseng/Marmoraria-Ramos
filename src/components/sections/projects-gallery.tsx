@@ -3,12 +3,8 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
-import { cn } from '@/lib/utils';
 import AnimateWrapper from '@/components/animate-wrapper';
-
-const categories = ["Todas", "Cozinhas", "Banheiros", "Áreas Externas", "Detalhes"];
 
 const projects = [
   { id: 'project-kitchen-1', category: 'Cozinhas', src: PlaceHolderImages.find(p => p.id === 'project-kitchen-1')?.imageUrl!, alt: 'Cozinha moderna com ilha de mármore', hint: 'modern kitchen' },
@@ -26,12 +22,7 @@ const projects = [
 ];
 
 export default function ProjectsGallery() {
-  const [activeCategory, setActiveCategory] = useState("Todas");
   const [lightboxImage, setLightboxImage] = useState<string | null>(null);
-
-  const filteredProjects = activeCategory === "Todas"
-    ? projects
-    : projects.filter(p => p.category === activeCategory);
 
   return (
     <section id="projetos" className="py-20 lg:py-32 bg-secondary">
@@ -40,26 +31,8 @@ export default function ProjectsGallery() {
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary text-center">Nossos Projetos</h2>
         </AnimateWrapper>
         
-        <AnimateWrapper delay="150ms">
-          <div className="flex justify-center flex-wrap gap-2 mt-8">
-            {categories.map(category => (
-              <Button
-                key={category}
-                variant={activeCategory === category ? "default" : "outline"}
-                onClick={() => setActiveCategory(category)}
-                className={cn(
-                  activeCategory === category && "bg-primary text-primary-foreground",
-                  "transition-colors"
-                )}
-              >
-                {category}
-              </Button>
-            ))}
-          </div>
-        </AnimateWrapper>
-
         <div className="mt-12 columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4">
-          {filteredProjects.map((project) => (
+          {projects.map((project) => (
             <AnimateWrapper key={project.id}>
               <div
                 className="relative overflow-hidden rounded-lg shadow-md cursor-pointer group"
