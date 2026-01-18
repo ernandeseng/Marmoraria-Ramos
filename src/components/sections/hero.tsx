@@ -21,6 +21,15 @@ export default function HeroSection() {
       )}
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 flex flex-col items-center p-4">
+        <div className="mb-[30px]">
+            <Image
+                src="/logo.png"
+                alt="Marmoraria Ramos Logo"
+                width={200}
+                height={191}
+                priority
+            />
+        </div>
         <div className="overflow-hidden">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight animate-fade-in-up [animation-delay:0.2s]">
             Elegância e Qualidade
