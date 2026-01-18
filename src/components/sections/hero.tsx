@@ -23,7 +23,7 @@ export default function HeroSection() {
       <div className="relative z-10 flex flex-col items-center p-4">
         <div className="mt-16 mb-10 animate-logo-fade-in">
           <div className="animate-logo-float">
-            <div className="relative w-[200px] h-[200px] md:w-[300px] md:h-[300px] rounded-full overflow-hidden drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]">
+            <div className="relative w-[200px] h-[200px] md:w-[300px] md:h-[300px] overflow-hidden drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]">
                 <Image
                     src="https://i.imgur.com/0lDQob8.jpeg"
                     alt="Marmoraria Ramos Logo"
