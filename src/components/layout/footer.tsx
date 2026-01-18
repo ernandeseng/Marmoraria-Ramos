@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Facebook, Instagram, Youtube, MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { Instagram, MapPin, Phone, Clock } from 'lucide-react';
 import Logo from '@/components/logo';
 
 const quickLinks = [
@@ -18,11 +18,9 @@ const socialLinks = [
 ];
 
 const contactInfo = {
-    address: "Rua 9, nº 165, Bairro Polo Industrial, Colina - SP, 14773-058",
+    address: "Rua Nove, 165, Colina - SP, 14770-000",
     phone: "(17) 99162-3444",
     whatsappHref: "https://wa.me/5517991623444?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.",
-    email: "contato@marmorariaramos.com.br",
-    emailHref: "mailto:contato@marmorariaramos.com.br",
 };
 
 const openingHours = [
@@ -58,7 +56,7 @@ export default function Footer() {
                   aria-label={social.label}
                   className="p-2 rounded-full text-primary-foreground/70 bg-primary-foreground/10 hover:bg-accent hover:text-accent-foreground transition-all duration-300 transform hover:scale-110"
                 >
-                  <social.icon className="h-6 w-6" />
+                  <social.icon className="h-8 w-8" />
                 </a>
               ))}
             </div>
@@ -89,10 +87,6 @@ export default function Footer() {
               <li className="flex items-center justify-center sm:justify-start gap-3">
                 <Phone className="h-4 w-4 flex-shrink-0 text-accent" />
                 <a href={contactInfo.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">{contactInfo.phone}</a>
-              </li>
-              <li className="flex items-center justify-center sm:justify-start gap-3">
-                <Mail className="h-4 w-4 flex-shrink-0 text-accent" />
-                <a href={contactInfo.emailHref} className="hover:text-accent transition-colors truncate">{contactInfo.email}</a>
               </li>
             </ul>
           </div>

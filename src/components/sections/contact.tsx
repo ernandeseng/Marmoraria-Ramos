@@ -9,8 +9,8 @@ const contactDetails = [
   {
     icon: <MapPin className="h-6 w-6 text-accent" />,
     title: 'Endereço',
-    text: 'Rua 9, nº 165, Bairro Polo Industrial',
-    subtext: 'Colina - SP, CEP: 14773-058',
+    text: 'Rua Nove, 165',
+    subtext: 'Colina - SP, 14770-000',
   },
   {
     icon: <Clock className="h-6 w-6 text-accent" />,
@@ -71,15 +71,6 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
                     <h4 className="font-semibold text-lg">WhatsApp</h4>
                     <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
                       ({whatsappNumber.slice(2, 4)}) {whatsappNumber.slice(4, 9)}-{whatsappNumber.slice(9)}
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 pt-1"><Mail className="h-6 w-6 text-accent" /></div>
-                  <div>
-                    <h4 className="font-semibold text-lg">Email</h4>
-                     <a href="mailto:contato@marmorariaramos.com.br" className="text-muted-foreground hover:text-accent transition-colors">
-                      contato@marmorariaramos.com.br
                     </a>
                   </div>
                 </div>
