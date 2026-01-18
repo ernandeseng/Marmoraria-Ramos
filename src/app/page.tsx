@@ -1,3 +1,35 @@
+import Header from '@/components/layout/header';
+import HeroSection from '@/components/sections/hero';
+import DifferentiatorsSection from '@/components/sections/differentiators';
+import AboutSection from '@/components/sections/about';
+import StatsSection from '@/components/sections/stats';
+import ProjectsGallery from '@/components/sections/projects-gallery';
+import MaterialsCatalog from '@/components/sections/materials-catalog';
+import TestimonialsSection from '@/components/sections/testimonials';
+import ContactSection from '@/components/sections/contact';
+import Footer from '@/components/layout/footer';
+import WhatsAppFloatButton from '@/components/whatsapp-float-button';
+import BackToTopButton from '@/components/back-to-top-button';
+
 export default function Home() {
-  return <></>;
+  const whatsappNumber = "5517999999999"; // Replace with your actual WhatsApp number
+
+  return (
+    <div className="flex flex-col min-h-screen bg-background">
+      <Header />
+      <main className="flex-grow">
+        <HeroSection />
+        <DifferentiatorsSection />
+        <AboutSection />
+        <StatsSection />
+        <ProjectsGallery />
+        <MaterialsCatalog />
+        <TestimonialsSection />
+        <ContactSection whatsappNumber={whatsappNumber} />
+      </main>
+      <Footer />
+      <WhatsAppFloatButton phoneNumber={whatsappNumber} />
+      <BackToTopButton />
+    </div>
+  );
 }

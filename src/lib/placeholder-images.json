@@ -1,3 +1,191 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Luxurious white and gold marble texture",
+      "imageUrl": "https://images.unsplash.com/photo-1608501821300-4f99e58bba77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXJibGUlMjB0ZXh0dXJlfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble texture"
+    },
+    {
+      "id": "about-image",
+      "description": "Modern kitchen with a marble island",
+      "imageUrl": "https://images.unsplash.com/photo-1565183928294-7063f23ce0f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwaXNsYW5kfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen island"
+    },
+    {
+      "id": "project-kitchen-1",
+      "imageUrl": "https://images.unsplash.com/photo-1556912167-f556f1f39fdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "project-bathroom-1",
+      "imageUrl": "https://images.unsplash.com/photo-1594873672629-61079318a5fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJibGUlMjBiYXRocm9vbXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble bathroom"
+    },
+    {
+      "id": "project-exterior-1",
+      "imageUrl": "https://images.unsplash.com/photo-1674831310093-8d4ee292d77d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb29sc2lkZSUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poolside granite"
+    },
+    {
+      "id": "project-details-1",
+      "imageUrl": "https://images.unsplash.com/photo-1605373849703-b974f6fa54a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJibGUlMjBkZXRhaWx8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble detail"
+    },
+    {
+      "id": "project-kitchen-2",
+      "imageUrl": "https://images.unsplash.com/photo-1699982757607-29c9e7f8de1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmFuaXRlJTIwY291bnRlcnRvcHxlbnwwfHx8fDE3Njg3NTA5NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "granite countertop"
+    },
+    {
+      "id": "project-bathroom-2",
+      "imageUrl": "https://images.unsplash.com/photo-1758548157466-7c454382035a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwYmF0aHJvb218ZW58MHx8fHwxNzY4NzM1OTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant bathroom"
+    },
+    {
+      "id": "project-exterior-2",
+      "imageUrl": "https://images.unsplash.com/photo-1708058459213-afee744f6f5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3V0ZG9vciUyMGtpdGNoZW58ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor kitchen"
+    },
+    {
+      "id": "project-details-2",
+      "imageUrl": "https://images.unsplash.com/photo-1542732056-648731297c97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdG9uZSUyMHRleHR1cmV8ZW58MHx8fHwxNzY4NzQ2NTkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stone texture"
+    },
+    {
+      "id": "project-kitchen-3",
+      "imageUrl": "https://images.unsplash.com/photo-1686023858216-4f54c853acf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsdXh1cnklMjBraXRjaGVufGVufDB8fHx8MTc2ODc1MDk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury kitchen"
+    },
+    {
+      "id": "project-bathroom-3",
+      "imageUrl": "https://images.unsplash.com/photo-1759605233915-76406790a491?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBzaW5rfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern sink"
+    },
+    {
+      "id": "project-kitchen-4",
+      "imageUrl": "https://images.unsplash.com/photo-1650804068570-7fb2e3dbf888?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXJrJTIwbWFyYmxlfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark marble"
+    },
+    {
+      "id": "project-bathroom-4",
+      "imageUrl": "https://images.unsplash.com/photo-1598698628558-986f2a58d892?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwYmF0aHJvb218ZW58MHx8fHwxNzY4NzUwOTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist bathroom"
+    },
+    {
+      "id": "granite-verde-ubatuba",
+      "imageUrl": "https://images.unsplash.com/photo-1527035757893-10e604670b78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmVlbiUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green granite"
+    },
+    {
+      "id": "granite-preto-sao-gabriel",
+      "imageUrl": "https://images.unsplash.com/photo-1699982759465-760038185549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibGFjayUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black granite"
+    },
+    {
+      "id": "granite-preto-absoluto",
+      "imageUrl": "https://images.unsplash.com/photo-1607949960908-3728b011826a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxibGFjayUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black granite"
+    },
+    {
+      "id": "granite-branco-dallas",
+      "imageUrl": "https://images.unsplash.com/photo-1671366673878-7a949e358614?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white granite"
+    },
+    {
+      "id": "granite-branco-siena",
+      "imageUrl": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMGdyYW5pdGV8ZW58MHx8fHwxNzY4NzUwOTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white granite"
+    },
+    {
+      "id": "granite-amarelo-ornamental",
+      "imageUrl": "https://images.unsplash.com/photo-1699982759465-760038185549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx5ZWxsb3clMjBncmFuaXRlfGVufDB8fHx8MTc2ODc1MDk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow granite"
+    },
+    {
+      "id": "granite-cinza-corumba",
+      "imageUrl": "https://images.unsplash.com/photo-1628879739403-fbed64ef230d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmV5JTIwZ3Jhbml0ZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey granite"
+    },
+    {
+      "id": "granite-cinza-andorinha",
+      "imageUrl": "https://images.unsplash.com/photo-1671366673878-7a949e358614?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmV5JTIwZ3Jhbml0ZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey granite"
+    },
+    {
+      "id": "marble-carrara",
+      "imageUrl": "https://images.unsplash.com/photo-1566041510394-cf7c8fe21800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white marble"
+    },
+    {
+      "id": "marble-calacatta",
+      "imageUrl": "https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2hpdGUlMjBtYXJibGV8ZW58MHx8fHwxNzY4NzUwOTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white marble"
+    },
+    {
+      "id": "marble-branco-parana",
+      "imageUrl": "https://images.unsplash.com/photo-1694378060976-66ee61c4f427?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aGl0ZSUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white marble"
+    },
+    {
+      "id": "marble-crema-marfil",
+      "imageUrl": "https://images.unsplash.com/photo-1690049098415-29f96fca22c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWlnZSUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beige marble"
+    },
+    {
+      "id": "marble-nero-marquina",
+      "imageUrl": "https://images.unsplash.com/photo-1616362258782-7511b61686ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black marble"
+    },
+    {
+      "id": "marble-travertino",
+      "imageUrl": "https://images.unsplash.com/photo-1717518212975-65fea9602f2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiZWlnZSUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beige marble"
+    },
+    {
+      "id": "marble-cinza-prime",
+      "imageUrl": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmV5JTIwbWFyYmxlfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey marble"
+    },
+    {
+      "id": "marble-marrom-imperador",
+      "imageUrl": "https://images.unsplash.com/photo-1629006307992-dc1891987730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicm93biUyMG1hcmJsZXxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brown marble"
+    },
+    {
+      "id": "quartz-branco-absoluto",
+      "imageUrl": "https://images.unsplash.com/photo-1541752504161-f5c7d409ab0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHF1YXJ0enxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white quartz"
+    },
+    {
+      "id": "quartz-cinza-stellar",
+      "imageUrl": "https://images.unsplash.com/photo-1723993385281-063998233e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmV5JTIwcXVhcnR6fGVufDB8fHx8MTc2ODc1MDk1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey quartz"
+    },
+    {
+      "id": "quartz-calacatta-unique",
+      "imageUrl": "https://images.unsplash.com/photo-1699279764549-0a887d2c7faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aGl0ZSUyMHF1YXJ0enxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white quartz"
+    },
+    {
+      "id": "quartz-preto-stellar",
+      "imageUrl": "https://images.unsplash.com/photo-1582103645388-b85304592cb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibGFjayUyMHF1YXJ0enxlbnwwfHx8fDE3Njg3NTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black quartz"
+    },
+    {
+      "id": "testimonial-1",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4NjczNDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4NjczNDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg2NzM0NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }

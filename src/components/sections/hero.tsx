@@ -1,0 +1,61 @@
+import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+
+export default function HeroSection() {
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
+
+  return (
+    <section id="home" className="relative h-screen w-full flex items-center justify-center text-center text-white overflow-hidden">
+      {heroImage && (
+        <Image
+          src={heroImage.imageUrl}
+          alt={heroImage.description}
+          fill
+          priority
+          className="object-cover"
+          data-ai-hint={heroImage.imageHint}
+        />
+      )}
+      <div className="absolute inset-0 bg-black/50" />
+      <div className="relative z-10 flex flex-col items-center p-4">
+        <div className="overflow-hidden">
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight animate-fade-in-up [animation-delay:0.2s]">
+            Elegância e Qualidade
+          </h1>
+        </div>
+        <div className="overflow-hidden">
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-light tracking-tight animate-fade-in-up [animation-delay:0.4s]">
+            em Mármore e Granito
+          </h1>
+        </div>
+        <div className="overflow-hidden mt-4">
+          <p className="max-w-2xl mx-auto text-base md:text-lg text-neutral-200 animate-fade-in-up [animation-delay:0.6s]">
+            Ampla variedade de materiais naturais e industrializados para transformar seus ambientes. Na Marmoraria Ramos, nosso compromisso é com a sua satisfação.
+          </p>
+        </div>
+        <div className="mt-8 animate-fade-in-up [animation-delay:0.8s]">
+          <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90 transform hover:scale-105 transition-transform duration-300">
+            <a href="#contato">SOLICITAR ORÇAMENTO</a>
+          </Button>
+        </div>
+      </div>
+       <style jsx>{`
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(20px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        .animate-fade-in-up {
+          animation: fadeInUp 0.8s ease-out forwards;
+          opacity: 0;
+        }
+      `}</style>
+    </section>
+  );
+}

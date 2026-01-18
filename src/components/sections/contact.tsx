@@ -1,0 +1,85 @@
+import { Clock, Mail, MapPin, Phone } from 'lucide-react';
+import AnimateWrapper from '@/components/animate-wrapper';
+import ContactForm from '@/components/contact-form';
+import Map from '@/components/map';
+
+const contactDetails = [
+  {
+    icon: <MapPin className="h-6 w-6 text-accent" />,
+    title: 'Endereço',
+    text: 'Rua 9, nº 165, Polo Industrial',
+    subtext: 'Colina - SP, CEP: 14773-058',
+  },
+  {
+    icon: <Clock className="h-6 w-6 text-accent" />,
+    title: 'Horário de Funcionamento',
+    text: 'Segunda a Sexta: 08:00 - 18:00',
+    subtext: 'Sábado: 08:00 - 12:00',
+  },
+];
+
+type ContactSectionProps = {
+  whatsappNumber: string;
+};
+
+export default function ContactSection({ whatsappNumber }: ContactSectionProps) {
+  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`;
+
+  return (
+    <section id="contato" className="py-20 lg:py-32 bg-background">
+      <div className="container mx-auto px-4">
+        <AnimateWrapper className="text-center">
+          <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">Entre em Contato</h2>
+          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">
+            Tem um projeto em mente? Solicite um orçamento sem compromisso.
+          </p>
+        </AnimateWrapper>
+
+        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <AnimateWrapper delay="150ms">
+            <div className="bg-card p-8 rounded-lg shadow-lg">
+              <h3 className="font-headline text-2xl font-semibold text-primary mb-6">Envie uma Mensagem</h3>
+              <ContactForm />
+            </div>
+          </AnimateWrapper>
+
+          <AnimateWrapper delay="300ms">
+            <div className="space-y-8">
+              {contactDetails.map(detail => (
+                <div key={detail.title} className="flex items-start gap-4">
+                  <div className="flex-shrink-0 pt-1">{detail.icon}</div>
+                  <div>
+                    <h4 className="font-semibold text-lg">{detail.title}</h4>
+                    <p className="text-muted-foreground">{detail.text}</p>
+                    {detail.subtext && <p className="text-muted-foreground">{detail.subtext}</p>}
+                  </div>
+                </div>
+              ))}
+               <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0 pt-1"><Phone className="h-6 w-6 text-accent" /></div>
+                  <div>
+                    <h4 className="font-semibold text-lg">WhatsApp</h4>
+                    <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors">
+                      ({whatsappNumber.slice(2, 4)}) {whatsappNumber.slice(4, 9)}-{whatsappNumber.slice(9)}
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="flex-shrink-0 pt-1"><Mail className="h-6 w-6 text-accent" /></div>
+                  <div>
+                    <h4 className="font-semibold text-lg">Email</h4>
+                     <a href="mailto:contato@marmorariaramos.com.br" className="text-muted-foreground hover:text-accent transition-colors">
+                      contato@marmorariaramos.com.br
+                    </a>
+                  </div>
+                </div>
+              <div className="aspect-video w-full overflow-hidden rounded-lg shadow-md mt-8">
+                <Map />
+              </div>
+            </div>
+          </AnimateWrapper>
+        </div>
+      </div>
+    </section>
+  );
+}
