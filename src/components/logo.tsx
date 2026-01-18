@@ -5,21 +5,12 @@ const Logo = (props: React.SVGProps<SVGSVGElement>) => (
     <text
       x="0"
       y="22"
-      fontSize="19"
-      fontWeight="600"
+      fontSize="20"
+      fontWeight="500"
       fill="currentColor"
       letterSpacing="-0.5"
     >
-      Marmoraria
-      <tspan
-        fontWeight="300"
-        fontSize="19"
-        fontStyle="normal"
-        letterSpacing="0"
-      >
-        {' '}
-        Ramos
-      </tspan>
+      Marmoraria Ramos
     </text>
   </svg>
 );
