@@ -1,6 +1,6 @@
 'use client';
 import { cn } from "@/lib/utils";
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 export const BackgroundGradient = ({
@@ -14,6 +14,12 @@ export const BackgroundGradient = ({
   containerClassName?: string;
   animate?: boolean;
 }) => {
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
   const variants = {
     initial: {
       backgroundPosition: "0% 50%",
@@ -22,6 +28,15 @@ export const BackgroundGradient = ({
       backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"],
     },
   };
+
+  if (!isMounted) {
+    return (
+      <div className={cn("relative p-[2px] group", containerClassName)}>
+        <div className={cn("relative z-10", className)}>{children}</div>
+      </div>
+    );
+  }
+
   return (
     <div className={cn("relative p-[2px] group", containerClassName)}>
       <motion.div
@@ -42,7 +57,7 @@ export const BackgroundGradient = ({
         }}
         className={cn(
           "absolute inset-0 rounded-lg z-[1] opacity-60 group-hover:opacity-100 blur-xl transition duration-500 will-change-transform",
-          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(210_29%_24%),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(210_29%_24%),transparent)]"
+          "bg-[radial-gradient(circle_farthest-side_at_0_100%,#d6a831,transparent),radial-gradient(circle_farthest-side_at_100%_0,#2d3e4f,transparent),radial-gradient(circle_farthest-side_at_100%_100%,#d6a831,transparent),radial-gradient(circle_farthest-side_at_0_0,#2d3e4f,transparent)]"
         )}
       />
       <motion.div
@@ -63,7 +78,7 @@ export const BackgroundGradient = ({
         }}
         className={cn(
           "absolute inset-0 rounded-lg z-[1] will-change-transform",
-          "bg-[radial-gradient(circle_farthest-side_at_0_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_100%_0,hsl(210_29%_24%),transparent),radial-gradient(circle_farthest-side_at_100%_100%,hsl(45_63%_52%),transparent),radial-gradient(circle_farthest-side_at_0_0,hsl(210_29%_24%),transparent)]"
+          "bg-[radial-gradient(circle_farthest-side_at_0_100%,#d6a831,transparent),radial-gradient(circle_farthest-side_at_100%_0,#2d3e4f,transparent),radial-gradient(circle_farthest-side_at_100%_100%,#d6a831,transparent),radial-gradient(circle_farthest-side_at_0_0,#2d3e4f,transparent)]"
         )}
       />
 
