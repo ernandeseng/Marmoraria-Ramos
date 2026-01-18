@@ -7,6 +7,7 @@ import Logo from '@/components/logo';
 
 const quickLinks = [
   { href: "#home", label: "Home" },
+  { href: "#servicos", label: "Serviços" },
   { href: "#sobre", label: "Sobre" },
   { href: "#catalogo", label: "Catálogo" },
   { href: "#projetos", label: "Projetos" },

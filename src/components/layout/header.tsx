@@ -1,11 +1,12 @@
 "use client"
 
-import { Album, FolderKanban, Home, Phone, User } from 'lucide-react'
+import { Album, FolderKanban, Home, Phone, User, Wrench } from 'lucide-react'
 import { NavBar } from "@/components/ui/tubelight-navbar"
 
 export default function Header() {
   const navItems = [
     { name: 'Home', url: '#home', icon: Home },
+    { name: 'Serviços', url: '#servicos', icon: Wrench },
     { name: 'Sobre', url: '#sobre', icon: User },
     { name: 'Catálogo', url: '#catalogo', icon: Album },
     { name: 'Projetos', url: '#projetos', icon: FolderKanban },
@@ -13,9 +14,6 @@ export default function Header() {
   ]
 
   return (
-    <>
-      {/* The navbar component */}
-      <NavBar items={navItems} />
-    </>
+    <NavBar items={navItems} />
   )
 }
