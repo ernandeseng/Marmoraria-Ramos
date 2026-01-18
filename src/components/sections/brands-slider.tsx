@@ -3,20 +3,20 @@ import AnimateWrapper from '@/components/animate-wrapper';
 
 const logos = [
   {
-    src: "https://svgl.app/library/nvidia-wordmark-light.svg",
-    alt: "Nvidia Logo",
+    src: "https://i.imgur.com/IoO1XWC.jpeg",
+    alt: "Basso",
   },
   {
-    src: "https://svgl.app/library/supabase_wordmark_light.svg",
-    alt: "Supabase Logo",
+    src: "https://i.imgur.com/gYxs9wc.jpeg",
+    alt: "LVS",
   },
   {
-    src: "https://svgl.app/library/openai_wordmark_light.svg",
-    alt: "OpenAI Logo",
+    src: "https://i.imgur.com/ORMotKq.jpeg",
+    alt: "Perez",
   },
   {
-    src: "https://svgl.app/library/turso-wordmark-light.svg",
-    alt: "Turso Logo",
+    src: "https://i.imgur.com/NEsO0SS.jpeg",
+    alt: "Construmat",
   },
   {
     src: "https://svgl.app/library/vercel_wordmark.svg",
@@ -49,7 +49,7 @@ export default function BrandsSlider() {
           </p>
         </AnimateWrapper>
         <AnimateWrapper className="mt-12" delay="150ms">
-          <LogoCloud logos={logos} />
+           <LogoCloud logos={logos} />
         </AnimateWrapper>
       </div>
     </section>
