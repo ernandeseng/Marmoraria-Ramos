@@ -8,14 +8,12 @@ import AboutSection from '@/components/sections/about';
 import StatsSection from '@/components/sections/stats';
 import ProjectsGallery from '@/components/sections/projects-gallery';
 import MaterialsCatalog from '@/components/sections/materials-catalog';
-import TestimonialsSection from '@/components/sections/testimonials';
 import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 import BrandsSlider from '@/components/sections/brands-slider';
-import BackToTopButton from '@/components/back-to-top-button';
 
 export default function Home() {
-  const whatsappNumber = "5517991623444"; // Replace with your actual WhatsApp number
+  const whatsappNumber = "17991623444";
 
   return (
     <div className="flex flex-col min-h-screen bg-background">
@@ -29,7 +27,6 @@ export default function Home() {
         <ProjectsGallery />
         <BrandsSlider />
         <MaterialsCatalog />
-        <TestimonialsSection />
         <ContactSection whatsappNumber={whatsappNumber} />
       </main>
       <Footer />

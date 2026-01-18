@@ -28,14 +28,14 @@ const logos = [
 
 export default function BrandsSlider() {
   return (
-    <section id="brands" className="py-20 lg:py-24 bg-background">
+    <section id="clientes" className="py-20 lg:py-24 bg-background">
       <div className="container mx-auto px-4 text-center">
         <AnimateWrapper>
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
-            As Melhores Marcas
+            Clientes que Confiam em Nosso Trabalho
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">
-            Trabalhamos apenas com fornecedores renomados para garantir a excelência e durabilidade em cada projeto.
+            Temos o orgulho de ter colaborado com uma variedade de clientes e parceiros para entregar projetos de excelência.
           </p>
         </AnimateWrapper>
         <AnimateWrapper className="mt-12" delay="100ms">
