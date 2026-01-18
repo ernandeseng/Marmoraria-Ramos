@@ -1,7 +1,7 @@
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
-import ContactForm from '@/components/contact-form';
 import Map from '@/components/map';
+import { Button } from '@/components/ui/button';
 
 const contactDetails = [
   {
@@ -23,7 +23,7 @@ type ContactSectionProps = {
 };
 
 export default function ContactSection({ whatsappNumber }: ContactSectionProps) {
-  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`;
+  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.`;
 
   return (
     <section id="contato" className="py-20 lg:py-32 bg-background">
@@ -31,15 +31,23 @@ export default function ContactSection({ whatsappNumber }: ContactSectionProps) 
         <AnimateWrapper className="text-center">
           <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">Entre em Contato</h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">
-            Tem um projeto em mente? Solicite um orçamento sem compromisso.
+            Tem um projeto em mente? Fale conosco para solicitar um orçamento.
           </p>
         </AnimateWrapper>
 
-        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <AnimateWrapper delay="150ms">
-            <div className="bg-card p-8 rounded-lg shadow-lg">
-              <h3 className="font-headline text-2xl font-semibold text-primary mb-6">Envie uma Mensagem</h3>
-              <ContactForm />
+            <div className="bg-card p-8 rounded-lg shadow-lg flex flex-col items-center justify-center text-center">
+              <h3 className="font-headline text-2xl font-semibold text-primary mb-4">Pronto para Começar?</h3>
+              <p className="text-muted-foreground mb-8 max-w-sm">
+                Clique no botão abaixo para falar conosco diretamente no WhatsApp e solicitar seu orçamento sem compromisso.
+              </p>
+              <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transform hover:scale-105 transition-transform duration-300">
+                <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="flex items-center">
+                  <Phone className="mr-2 h-5 w-5" />
+                  Iniciar Conversa no WhatsApp
+                </a>
+              </Button>
             </div>
           </AnimateWrapper>
 
