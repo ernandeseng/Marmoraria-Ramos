@@ -13,7 +13,6 @@ const materialsData = [
         { id: 'granite-vermelho-capao-bonito', name: 'Vermelho Capão Bonito' },
         { id: 'granite-verde-ubatuba', name: 'Verde Ubatuba' },
         { id: 'granite-preto-sao-gabriel', name: 'Preto São Gabriel' },
-        { id: 'granite-preto-absoluto', name: 'Preto Absoluto' },
         { id: 'granite-preto-via-lactea', name: 'Preto Via Láctea' },
         { id: 'granite-branco-siena', name: 'Branco Siena' },
         { id: 'granite-marrom-absoluto', name: 'Marrom Absoluto' },
@@ -26,8 +25,6 @@ const materialsData = [
     description: 'Com sua aparência suave e fosca, os limestones trazem um toque de elegância natural a qualquer ambiente, sendo perfeitos para revestimentos internos e externos.',
     items: [
         { id: 'limestone-bege-bahia', name: 'Bege Bahia' },
-        { id: 'limestone-cinza', name: 'Cinza' },
-        { id: 'limestone-branco', name: 'Branco' },
         { id: 'limestone-creme', name: 'Creme' },
         { id: 'limestone-grafite', name: 'Grafite' },
     ]
@@ -51,7 +48,6 @@ const materialsData = [
     description: 'Combinando a beleza da pedra natural com a tecnologia, os quartzos são extremamente resistentes a manchas e riscos, oferecendo uma vasta gama de cores e padrões consistentes.',
     items: [
       { id: 'quartz-branco-absoluto', name: 'Branco Absoluto' },
-      { id: 'quartz-calacatta-unique', name: 'Calacatta Unique' },
     ]
   }
 ];
