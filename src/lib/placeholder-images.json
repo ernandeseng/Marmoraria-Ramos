@@ -8,9 +8,9 @@
     },
     {
       "id": "about-image",
-      "description": "Modern kitchen with a marble island",
-      "imageUrl": "https://images.unsplash.com/photo-1565183928294-7063f23ce0f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxraXRjaGVuJTIwaXNsYW5kfGVufDB8fHx8MTc2ODc1MDk1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "kitchen island"
+      "description": "Cozinha moderna com bancadas de mármore",
+      "imageUrl": "https://i.imgur.com/fM3tnqH.jpeg",
+      "imageHint": "marble kitchen"
     },
     {
       "id": "project-kitchen-1",
@@ -179,7 +179,7 @@
     },
     {
       "id": "testimonial-2",
-      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4NjczNDY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4NjczNDY1fDA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
