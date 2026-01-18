@@ -4,6 +4,7 @@ import DifferentiatorsSection from '@/components/sections/differentiators';
 import AboutSection from '@/components/sections/about';
 import StatsSection from '@/components/sections/stats';
 import ProjectsGallery from '@/components/sections/projects-gallery';
+import BrandsSlider from '@/components/sections/brands-slider';
 import MaterialsCatalog from '@/components/sections/materials-catalog';
 import TestimonialsSection from '@/components/sections/testimonials';
 import ContactSection from '@/components/sections/contact';
@@ -23,6 +24,7 @@ export default function Home() {
         <AboutSection />
         <StatsSection />
         <ProjectsGallery />
+        <BrandsSlider />
         <MaterialsCatalog />
         <TestimonialsSection />
         <ContactSection whatsappNumber={whatsappNumber} />
