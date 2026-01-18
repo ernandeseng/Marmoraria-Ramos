@@ -25,7 +25,7 @@ export default function HeroSection() {
           <div className="animate-logo-float">
             <div className="relative w-[200px] h-[200px] md:w-[300px] md:h-[300px] overflow-hidden drop-shadow-[0_8px_24px_rgba(0,0,0,0.4)]">
                 <Image
-                    src="https://i.imgur.com/9ktbDjv.png"
+                    src="https://i.imgur.com/9Nv5Nxg.png"
                     alt="Marmoraria Ramos Logo"
                     fill
                     priority
