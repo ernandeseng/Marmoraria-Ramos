@@ -167,6 +167,12 @@
       "description": "Equipe da Marmoraria Ramos",
       "imageUrl": "https://i.imgur.com/5MRtjHX.jpeg",
       "imageHint": "team photo"
+    },
+    {
+      "id": "services-banner",
+      "description": "Marble workshop with tools",
+      "imageUrl": "https://images.unsplash.com/photo-1582265050024-a7b2c29a2760?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJibGUlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3Njg3NTU4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble workshop"
     }
   ]
 }

@@ -1,5 +1,7 @@
 'use client';
 
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Layers, Waves, DraftingCompass, CookingPot, Bath, DoorOpen } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
@@ -38,17 +40,34 @@ const services = [
 ];
 
 export default function ServicesSection() {
+  const servicesBanner = PlaceHolderImages.find(img => img.id === 'services-banner');
+
   return (
     <section id="servicos" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
-        <AnimateWrapper className="text-center mb-16">
-          <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
-            Nossos Serviços
-          </h2>
-          <p className="mt-4 max-w-3xl mx-auto text-muted-foreground">
-            Oferecemos soluções completas em mármore e granito, desde a fabricação até a instalação. Cuidamos de cada detalhe para garantir um resultado impecável em seu projeto.
-          </p>
-        </AnimateWrapper>
+        <div className="relative rounded-lg overflow-hidden mb-16">
+          {servicesBanner && (
+            <Image
+              src={servicesBanner.imageUrl}
+              alt={servicesBanner.description}
+              fill
+              className="object-cover"
+              data-ai-hint={servicesBanner.imageHint}
+            />
+          )}
+          <div className="absolute inset-0 bg-black/60" />
+          <div className="relative z-10 py-12 md:py-16">
+            <AnimateWrapper className="text-center">
+              <h2 className="font-headline text-3xl md:text-4xl font-semibold text-white">
+                Nossos Serviços
+              </h2>
+              <p className="mt-4 max-w-3xl mx-auto text-neutral-200">
+                Oferecemos soluções completas em mármore e granito, desde a fabricação até a instalação. Cuidamos de cada detalhe para garantir um resultado impecável em seu projeto.
+              </p>
+            </AnimateWrapper>
+          </div>
+        </div>
+        
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <AnimateWrapper key={service.title} delay={`${index * 50}ms`}>
