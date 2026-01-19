@@ -7,7 +7,7 @@ import AnimatedCounter from '@/components/animated-counter';
 const stats = [
   {
     icon: <CalendarDays className="h-10 w-10 text-accent" />,
-    value: 15,
+    value: 10,
     label: 'Anos de Experiência',
   },
   {
