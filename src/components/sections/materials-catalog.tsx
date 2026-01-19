@@ -16,23 +16,11 @@ const materialsData = [
     category: 'Granitos',
     description: 'Conhecidos por sua durabilidade e resistência, os granitos são ideais para áreas de alto tráfego e superfícies que exigem grande robustez, combinando beleza natural e funcionalidade.',
     items: [
-        { id: 'granite-vermelho-capao-bonito', name: 'Vermelho Capão Bonito' },
-        { id: 'granite-verde-ubatuba', name: 'Verde Ubatuba' },
-        { id: 'granite-preto-sao-gabriel', name: 'Preto São Gabriel' },
-        { id: 'granite-preto-via-lactea', name: 'Preto Via Láctea' },
-        { id: 'granite-branco-siena', name: 'Branco Siena' },
-        { id: 'granite-marrom-absoluto', name: 'Marrom Absoluto' },
         { id: 'granite-branco-itaunas', name: 'Branco Itaunas' },
-        { id: 'granite-cinza-castelo', name: 'Cinza Castelo' },
-    ]
-  },
-  {
-    category: 'Limestones',
-    description: 'Com sua aparência suave e fosca, os limestones trazem um toque de elegância natural a qualquer ambiente, sendo perfeitos para revestimentos internos e externos.',
-    items: [
-        { id: 'limestone-bege-bahia', name: 'Bege Bahia' },
-        { id: 'limestone-creme', name: 'Creme' },
-        { id: 'limestone-grafite', name: 'Grafite' },
+        { id: 'granite-preto-sao-gabriel', name: 'Preto São Gabriel' },
+        { id: 'granite-arabesco', name: 'Arabesco' },
+        { id: 'granite-verde-ubatuba', name: 'Verde Ubatuba' },
+        { id: 'granite-cinza-andorinha', name: 'Cinza Andorinha' },
     ]
   },
   {
@@ -40,20 +28,12 @@ const materialsData = [
     description: 'Famosos por sua beleza clássica e atemporal, os mármores oferecem sofisticação e luxo, ideais para bancadas, pisos e revestimentos.',
     items: [
         { id: 'marble-carrara', name: 'Carrara' },
-        { id: 'marble-branco-parana', name: 'Branco Paraná' },
+        { id: 'marble-calacatta', name: 'Calacatta' },
+        { id: 'marble-botticino', name: 'Botticino' },
+        { id: 'marble-marrom-imperial', name: 'Marrom Imperial' },
+        { id: 'marble-travertino-turco-bruto', name: 'Travertino Turco Bruto' },
+        { id: 'marble-parana', name: 'Paraná' },
         { id: 'marble-crema-marfil', name: 'Crema Marfil' },
-        { id: 'marble-nero-marquina', name: 'Nero Marquina' },
-        { id: 'marble-cinza-prime', name: 'Cinza Prime' },
-        { id: 'marble-marrom-imperador', name: 'Marrom Imperador' },
-        { id: 'marble-branco-espirito-santo', name: 'Branco Espírito Santo' },
-        { id: 'marble-bege-bahia', name: 'Bege Bahia' },
-    ]
-  },
-  {
-    category: 'Quartzos',
-    description: 'Combinando a beleza da pedra natural com a tecnologia, os quartzos são extremamente resistentes a manchas e riscos, oferecendo uma vasta gama de cores e padrões consistentes.',
-    items: [
-      { id: 'quartz-branco-absoluto', name: 'Branco Absoluto' },
     ]
   }
 ];
