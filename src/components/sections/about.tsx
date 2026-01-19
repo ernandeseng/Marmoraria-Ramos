@@ -16,7 +16,7 @@ const slides = [
       <Image src="https://i.imgur.com/g3UM07l.jpeg" alt="Inauguração 1" fill className="object-cover" />
   </div>,
   <div key={2} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md bg-black">
-      <video src="https://i.imgur.com/KKAq6tx.mp4" controls playsInline className="w-full h-full object-contain" poster="https://i.imgur.com/g3UM07l.jpeg" />
+      <video src="https://i.imgur.com/KKAq6tx.mp4" controls playsInline className="w-full h-full object-contain" />
   </div>,
   <div key={3} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
       <Image src="https://i.imgur.com/fM3tnqH.jpeg" alt="Fachada" fill className="object-cover" />

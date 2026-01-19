@@ -15,7 +15,7 @@ const contactDetails = [
   {
     icon: <Clock className="h-6 w-6 text-accent" />,
     title: 'Horário de Funcionamento',
-    text: 'Segunda a Sexta: 08:00 - 18:00',
+    text: 'Segunda a Sexta: 08:00 - 17:30',
     subtext: 'Sábado: 08:00 - 12:00',
   },
 ];

@@ -25,7 +25,7 @@ const contactInfo = {
 };
 
 const openingHours = [
-    "Segunda a Sexta: 08:00 - 18:00",
+    "Segunda a Sexta: 08:00 - 17:30",
     "Sábado: 08:00 - 12:00",
 ];
 
