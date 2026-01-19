@@ -40,6 +40,7 @@ export function NavBar({ items, className }: NavBarProps) {
                 "relative cursor-pointer text-xs sm:text-sm font-semibold px-2 py-1.5 sm:px-4 sm:py-2 rounded-full transition-colors",
                 "text-foreground/80 hover:text-primary",
                 isActive && "bg-muted text-primary",
+                item.name === 'Home' && 'hidden sm:block'
               )}
             >
               <span className="relative z-10">{item.name}</span>
