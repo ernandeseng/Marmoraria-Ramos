@@ -2,8 +2,8 @@
 
 import Image from 'next/image';
 import { CheckCircle } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import AnimateWrapper from '@/components/animate-wrapper';
+import { Carousel } from '@/components/media-carousel';
 
 const strengths = [
   "Atendimento Personalizado",
@@ -11,9 +11,20 @@ const strengths = [
   "Garantia de Qualidade",
 ];
 
-export default function AboutSection() {
-  const aboutImage = PlaceHolderImages.find(img => img.id === 'about-image');
+const slides = [
+  <div key={1} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.imgur.com/g3UM07l.jpeg" alt="Inauguração 1" fill className="object-cover" />
+  </div>,
+  <div key={2} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md bg-black">
+      <video src="https://i.imgur.com/KKAq6tx.mp4" controls playsInline className="w-full h-full object-contain" poster="https://i.imgur.com/g3UM07l.jpeg" />
+  </div>,
+  <div key={3} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.imgur.com/fM3tnqH.jpeg" alt="Fachada" fill className="object-cover" />
+  </div>
+];
 
+
+export default function AboutSection() {
   return (
     <section id="sobre" className="py-20 lg:py-32 bg-background">
       <div className="container mx-auto px-4">
@@ -37,17 +48,7 @@ export default function AboutSection() {
             </div>
           </AnimateWrapper>
           <AnimateWrapper>
-            <div className="relative aspect-square lg:aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
-              {aboutImage && (
-                <Image
-                  src={aboutImage.imageUrl}
-                  alt={aboutImage.description}
-                  fill
-                  className="object-cover"
-                  data-ai-hint={aboutImage.imageHint}
-                />
-              )}
-            </div>
+             <Carousel slides={slides} options={{ loop: true }} />
           </AnimateWrapper>
         </div>
       </div>
