@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Gem, Palette, Scaling } from 'lucide-react';
 import AnimateWrapper from '@/components/animate-wrapper';
 import React from 'react';
+import { GlowEffect } from '@/components/ui/glow-effect';
 
 const differentiators = [
   {
@@ -37,8 +38,16 @@ export default function DifferentiatorsSection() {
         </AnimateWrapper>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
-            <AnimateWrapper key={item.title} delay={`${index * 30}ms`}>
-              <Card className="text-center h-full bg-card px-5 py-8 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+            <AnimateWrapper key={item.title} delay={`${index * 30}ms`} className="relative group overflow-hidden rounded-lg">
+               <GlowEffect
+                colors={['hsl(var(--accent))', 'hsl(var(--primary))']}
+                blur="stronger"
+                scale={1.2}
+                className="group-hover:scale-110 transition-transform duration-300"
+                mode="rotate"
+                duration={10}
+              />
+              <Card className="relative z-10 text-center h-full bg-card px-5 py-8 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <CardHeader className="flex flex-col items-center p-0">
                   <div className="mb-4">{item.icon}</div>
                   <CardTitle className="font-headline text-xl">{item.title}</CardTitle>
