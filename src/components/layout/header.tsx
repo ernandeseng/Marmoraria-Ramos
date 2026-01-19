@@ -2,7 +2,7 @@
 
 import React, { useState } from "react"
 import Link from 'next/link';
-import { Menu, X, Home, Wrench, User, FolderKanban, Phone, LucideIcon } from 'lucide-react';
+import { Menu, X, Home, Wrench, User, FolderKanban, Phone, Users, LucideIcon } from 'lucide-react';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
 import Logo from '@/components/logo';
 import { Button } from '@/components/ui/button';
@@ -12,6 +12,7 @@ const navItems: { name: string; url: string; icon: LucideIcon }[] = [
   { name: 'Home', url: '#home', icon: Home },
   { name: 'Serviços', url: '#servicos', icon: Wrench },
   { name: 'Sobre', url: '#sobre', icon: User },
+  { name: 'Equipe', url: '#equipe', icon: Users },
   { name: 'Projetos', url: '#projetos', icon: FolderKanban },
   { name: 'Contato', url: '#contato', icon: Phone }
 ];

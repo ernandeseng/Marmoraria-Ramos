@@ -9,6 +9,7 @@ const quickLinks = [
   { href: "#home", label: "Home" },
   { href: "#servicos", label: "Serviços" },
   { href: "#sobre", label: "Sobre" },
+  { href: "#equipe", label: "Equipe" },
   { href: "#projetos", label: "Projetos" },
   { href: "#contato", label: "Contato" },
 ];

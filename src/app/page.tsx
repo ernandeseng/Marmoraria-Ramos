@@ -13,6 +13,7 @@ import Footer from '@/components/layout/footer';
 import BrandsSlider from '@/components/sections/brands-slider';
 import WhatsAppFloatButton from '@/components/whatsapp-float-button';
 import BackToTopButton from '@/components/back-to-top-button';
+import TeamSection from '@/components/sections/team';
 
 export default function Home() {
   const whatsappNumber = "17991623444";
@@ -25,6 +26,7 @@ export default function Home() {
         <DifferentiatorsSection />
         <ServicesSection />
         <AboutSection />
+        <TeamSection />
         <StatsSection />
         <ProjectsGallery />
         <BrandsSlider />
