@@ -32,7 +32,7 @@ export default function AboutSection() {
           <AnimateWrapper delay="100ms">
             <div>
               <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
-                Transforme Seus Ambientes com Qualidade e Sofisticação
+                Quem Somos
               </h2>
               <p className="mt-6 text-muted-foreground leading-relaxed">
                 Na Marmoraria Ramos, unimos tradição e inovação para criar peças únicas em mármore, granito e quartzo. Com anos de experiência, nossa equipe é dedicada a oferecer o melhor acabamento, cumprir rigorosamente os prazos e garantir a total satisfação após a instalação.
