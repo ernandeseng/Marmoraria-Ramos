@@ -31,6 +31,18 @@ const projects: Project[] = [
   { id: 'project-11', src: 'https://i.imgur.com/J2ay9uu.jpeg', alt: 'Projeto de marmoraria 11', hint: 'granite stairs', type: 'image' },
   { id: 'project-12', src: 'https://i.imgur.com/Fy0Tuam.jpeg', alt: 'Projeto de marmoraria 12', hint: 'outdoor stone', type: 'image' },
   { id: 'project-13', src: 'https://i.imgur.com/cViZv2k.jpeg', alt: 'Projeto de marmoraria 13', hint: 'luxury bathroom', type: 'image' },
+  { id: 'project-14', src: 'https://i.ibb.co/tPstH12C/Whats-App-Image-2026-01-19-at-09-39-45.jpg', alt: 'Projeto de marmoraria 14', hint: 'stone work', type: 'image' },
+  { id: 'project-15', src: 'https://i.ibb.co/vCqC713z/Whats-App-Image-2026-01-19-at-09-39-50.jpg', alt: 'Projeto de marmoraria 15', hint: 'stone work', type: 'image' },
+  { id: 'project-16', src: 'https://i.ibb.co/vxpXM177/Whats-App-Image-2026-01-19-at-09-39-54.jpg', alt: 'Projeto de marmoraria 16', hint: 'stone work', type: 'image' },
+  { id: 'project-17', src: 'https://i.ibb.co/spZ8zG33/Whats-App-Image-2026-01-19-at-09-40-00.jpg', alt: 'Projeto de marmoraria 17', hint: 'stone work', type: 'image' },
+  { id: 'project-18', src: 'https://i.ibb.co/9mqFyhbk/Whats-App-Image-2026-01-19-at-09-45-32.jpg', alt: 'Projeto de marmoraria 18', hint: 'stone work', type: 'image' },
+  { id: 'project-19', src: 'https://i.ibb.co/5Wk1Hj9Q/Whats-App-Image-2026-01-19-at-09-45-37.jpg', alt: 'Projeto de marmoraria 19', hint: 'stone work', type: 'image' },
+  { id: 'project-20', src: 'https://i.ibb.co/8npmkX2m/Whats-App-Image-2026-01-19-at-09-45-42.jpg', alt: 'Projeto de marmoraria 20', hint: 'stone work', type: 'image' },
+  { id: 'project-21', src: 'https://i.ibb.co/21W5qJZj/Whats-App-Image-2026-01-19-at-09-45-47.jpg', alt: 'Projeto de marmoraria 21', hint: 'stone work', type: 'image' },
+  { id: 'project-22', src: 'https://i.ibb.co/0kjx3dC/Whats-App-Image-2026-01-19-at-09-45-52.jpg', alt: 'Projeto de marmoraria 22', hint: 'stone work', type: 'image' },
+  { id: 'project-23', src: 'https://i.ibb.co/Csh09Wrs/Whats-App-Image-2026-01-19-at-09-46-08.jpg', alt: 'Projeto de marmoraria 23', hint: 'stone work', type: 'image' },
+  { id: 'project-24', src: 'https://i.ibb.co/JwFz6v8W/Whats-App-Image-2026-01-19-at-09-39-36.jpg', alt: 'Projeto de marmoraria 24', hint: 'stone work', type: 'image' },
+  { id: 'project-25', src: 'https://i.ibb.co/cKMZ20wc/Whats-App-Image-2026-01-19-at-09-39-40.jpg', alt: 'Projeto de marmoraria 25', hint: 'stone work', type: 'image' },
 ];
 
 export default function ProjectsGallery() {

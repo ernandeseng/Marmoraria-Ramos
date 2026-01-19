@@ -40,6 +40,12 @@ const nextConfig: NextConfig = {
         hostname: 'svgl.app',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'i.ibb.co',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
