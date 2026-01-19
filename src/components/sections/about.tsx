@@ -23,7 +23,19 @@ const slides = [
   </div>,
   <div key={4} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
       <Image src="https://i.imgur.com/mKLKUkR.jpeg" alt="Equipe Marmoraria" fill className="object-cover" />
-  </div>
+  </div>,
+  <div key={5} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.ibb.co/0R2pkmS4/Whats-App-Image-2026-01-19-at-10-01-46.jpg" alt="Detalhe de acabamento" fill className="object-cover" />
+  </div>,
+  <div key={6} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.ibb.co/My4j789T/Whats-App-Image-2026-01-19-at-10-01-42.jpg" alt="Instalação de bancada" fill className="object-cover" />
+  </div>,
+  <div key={7} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.ibb.co/nqwB8yHh/Whats-App-Image-2026-01-19-at-10-01-54.jpg" alt="Pedra sendo cortada" fill className="object-cover" />
+  </div>,
+  <div key={8} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md bg-black">
+      <video src="https://i.imgur.com/qKOBhHW.mp4" controls playsInline className="w-full h-full object-contain" />
+  </div>,
 ];
 
 
