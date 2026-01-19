@@ -20,10 +20,10 @@ export default function Home() {
     <div className="flex flex-col min-h-screen bg-background">
       <main className="flex-grow">
         <HeroSection />
-        <DifferentiatorsSection />
         <ServicesSection />
         <AboutSection />
         <TeamSection />
+        <DifferentiatorsSection />
         <StatsSection />
         <ProjectsGallery />
         <BrandsSlider />
