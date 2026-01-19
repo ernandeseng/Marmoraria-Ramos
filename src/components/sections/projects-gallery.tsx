@@ -18,6 +18,7 @@ const projects: Project[] = [
   { id: 'video-1', src: 'https://i.imgur.com/lWfhs2c.mp4', poster: 'https://i.imgur.com/lWfhs2cl.jpg', alt: 'Vídeo do projeto 1', type: 'video' },
   { id: 'video-2', src: 'https://i.imgur.com/OnpUzgR.mp4', poster: 'https://i.imgur.com/OnpUzgRl.jpg', alt: 'Vídeo do projeto 2', type: 'video' },
   { id: 'video-3', src: 'https://i.imgur.com/A0vzyZE.mp4', poster: 'https://i.imgur.com/A0vzyZEl.jpg', alt: 'Vídeo do projeto 3', type: 'video' },
+  { id: 'video-4', src: 'https://i.imgur.com/wCNEmbb.mp4', poster: 'https://i.imgur.com/wCNEmbbl.jpg', alt: 'Vídeo do projeto 4', type: 'video' },
   { id: 'project-1', src: 'https://i.imgur.com/uBv1SUg.jpeg', alt: 'Projeto de marmoraria 1', hint: 'marble project', type: 'image' },
   { id: 'project-2', src: 'https://i.imgur.com/6xHvyGU.jpeg', alt: 'Projeto de marmoraria 2', hint: 'granite project', type: 'image' },
   { id: 'project-3', src: 'https://i.imgur.com/U9l4ALS.jpeg', alt: 'Projeto de marmoraria 3', hint: 'stone project', type: 'image' },
