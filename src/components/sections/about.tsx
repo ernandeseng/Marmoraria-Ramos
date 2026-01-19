@@ -20,6 +20,9 @@ const slides = [
   </div>,
   <div key={3} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
       <Image src="https://i.imgur.com/fM3tnqH.jpeg" alt="Fachada" fill className="object-cover" />
+  </div>,
+  <div key={4} className="relative aspect-[4/3] w-full h-full overflow-hidden rounded-md">
+      <Image src="https://i.imgur.com/mKLKUkR.jpeg" alt="Equipe Marmoraria" fill className="object-cover" />
   </div>
 ];
 
