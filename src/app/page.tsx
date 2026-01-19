@@ -11,7 +11,6 @@ import MaterialsCatalog from '@/components/sections/materials-catalog';
 import ContactSection from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
 import BrandsSlider from '@/components/sections/brands-slider';
-import WhatsAppFloatButton from '@/components/whatsapp-float-button';
 import BackToTopButton from '@/components/back-to-top-button';
 import TeamSection from '@/components/sections/team';
 
@@ -34,7 +33,6 @@ export default function Home() {
         <ContactSection whatsappNumber={whatsappNumber} />
       </main>
       <Footer />
-      <WhatsAppFloatButton phoneNumber={whatsappNumber} />
       <BackToTopButton />
     </div>
   );
