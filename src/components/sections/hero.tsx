@@ -3,12 +3,14 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Header from '@/components/layout/header';
 
 export default function HeroSection() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-background');
 
   return (
     <section id="home" className="relative h-screen w-full flex items-center justify-center text-center text-white overflow-hidden">
+      <Header />
       {heroImage && (
         <Image
           src={heroImage.imageUrl}

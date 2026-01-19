@@ -1,6 +1,5 @@
 'use client';
 
-import Header from '@/components/layout/header';
 import HeroSection from '@/components/sections/hero';
 import DifferentiatorsSection from '@/components/sections/differentiators';
 import ServicesSection from '@/components/sections/services';
@@ -19,7 +18,6 @@ export default function Home() {
 
   return (
     <div className="flex flex-col min-h-screen bg-background">
-      <Header />
       <main className="flex-grow">
         <HeroSection />
         <DifferentiatorsSection />
