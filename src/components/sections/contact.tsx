@@ -9,7 +9,7 @@ const contactDetails = [
   {
     icon: <MapPin className="h-6 w-6 text-accent" />,
     title: 'Endereço',
-    text: 'Rua Nove, 165',
+    text: 'Rua Nove, 165 - Polo Industrial',
     subtext: 'Colina - SP, 14770-000',
   },
   {

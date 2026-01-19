@@ -19,7 +19,7 @@ const socialLinks = [
 ];
 
 const contactInfo = {
-    address: "Rua Nove, 165, Colina - SP, 14770-000",
+    address: "Rua Nove, 165, Polo Industrial, Colina - SP, 14770-000",
     phone: "(17) 99162-3444",
     whatsappHref: "https://wa.me/5517991623444?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento.",
 };
