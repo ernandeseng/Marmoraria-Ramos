@@ -1,10 +1,10 @@
 "use client";
 import type React from "react";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import type { EmblaCarouselType, EmblaOptionsType } from "embla-carousel";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
-import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 type PropType = {
@@ -72,75 +72,13 @@ export const DotButton: React.FC<PropTypeButton> = (props) => {
   );
 };
 
-type UseAutoplayProgressType = {
-  showAutoplayProgress: boolean;
-};
-
-export const useAutoplayProgress = <ProgressElement extends HTMLElement>(
-  emblaApi: EmblaCarouselType | undefined,
-  progressNode: React.RefObject<ProgressElement>
-): UseAutoplayProgressType => {
-  const [showAutoplayProgress, setShowAutoplayProgress] = useState(false);
-  const animationName = useRef("");
-  const timeoutId = useRef(0);
-  const rafId = useRef(0);
-
-  const startProgress = useCallback((timeUntilNext: number | null) => {
-    const node = progressNode.current;
-
-    if (!node) return;
-    if (timeUntilNext === null) return;
-
-    if (!animationName.current) {
-      const style = window.getComputedStyle(node);
-      animationName.current = style.animationName;
-    }
-
-    node.style.animationName = "none";
-    node.style.transform = "translate3d(0,0,0)";
-
-    rafId.current = window.requestAnimationFrame(() => {
-      timeoutId.current = window.setTimeout(() => {
-        node.style.animationName = animationName.current;
-        node.style.animationDuration = `${timeUntilNext}ms`;
-      }, 0);
-    });
-
-    setShowAutoplayProgress(true);
-  }, []);
-
-  useEffect(() => {
-    const autoplay = emblaApi?.plugins()?.autoplay;
-    if (!autoplay) return;
-
-    emblaApi
-      .on("autoplay:timerset", () => startProgress(autoplay.timeUntilNext()))
-      .on("autoplay:timerstopped", () => setShowAutoplayProgress(false));
-  }, [emblaApi, startProgress]);
-
-  useEffect(() => {
-    return () => {
-      cancelAnimationFrame(rafId.current);
-      clearTimeout(timeoutId.current);
-    };
-  }, []);
-
-  return {
-    showAutoplayProgress,
-  };
-};
-
 type UseAutoplayType = {
-  autoplayIsPlaying: boolean;
-  toggleAutoplay: () => void;
   onAutoplayButtonClick: (callback: () => void) => void;
 };
 
 export const useAutoplay = (
   emblaApi: EmblaCarouselType | undefined
 ): UseAutoplayType => {
-  const [autoplayIsPlaying, setAutoplayIsPlaying] = useState(false);
-
   const onAutoplayButtonClick = useCallback(
     (callback: () => void) => {
       const autoplay = emblaApi?.plugins()?.autoplay;
@@ -157,64 +95,105 @@ export const useAutoplay = (
     [emblaApi]
   );
 
-  const toggleAutoplay = useCallback(() => {
-    const autoplay = emblaApi?.plugins()?.autoplay;
-    if (!autoplay) return;
+  return {
+    onAutoplayButtonClick,
+  };
+};
 
-    const playOrStop = autoplay.isPlaying() ? autoplay.stop : autoplay.play;
-    playOrStop();
+type UsePrevNextButtonsType = {
+  prevBtnDisabled: boolean;
+  nextBtnDisabled: boolean;
+  onPrevButtonClick: () => void;
+  onNextButtonClick: () => void;
+};
+
+export const usePrevNextButtons = (
+  emblaApi: EmblaCarouselType | undefined
+): UsePrevNextButtonsType => {
+  const [prevBtnDisabled, setPrevBtnDisabled] = useState(true);
+  const [nextBtnDisabled, setNextBtnDisabled] = useState(true);
+
+  const onPrevButtonClick = useCallback(() => {
+    if (!emblaApi) return;
+    emblaApi.scrollPrev();
   }, [emblaApi]);
+
+  const onNextButtonClick = useCallback(() => {
+    if (!emblaApi) return;
+    emblaApi.scrollNext();
+  }, [emblaApi]);
+
+  const onSelect = useCallback((emblaApi: EmblaCarouselType) => {
+    setPrevBtnDisabled(!emblaApi.canScrollPrev());
+    setNextBtnDisabled(!emblaApi.canScrollNext());
+  }, []);
 
   useEffect(() => {
-    const autoplay = emblaApi?.plugins()?.autoplay;
-    if (!autoplay) return;
+    if (!emblaApi) return;
 
-    setAutoplayIsPlaying(autoplay.isPlaying());
-    emblaApi
-      .on("autoplay:play", () => setAutoplayIsPlaying(true))
-      .on("autoplay:stop", () => setAutoplayIsPlaying(false))
-      .on("reInit", () => setAutoplayIsPlaying(autoplay.isPlaying()));
-  }, [emblaApi]);
+    onSelect(emblaApi);
+    emblaApi.on("reInit", onSelect).on("select", onSelect);
+  }, [emblaApi, onSelect]);
 
   return {
-    autoplayIsPlaying,
-    toggleAutoplay,
-    onAutoplayButtonClick,
+    prevBtnDisabled,
+    nextBtnDisabled,
+    onPrevButtonClick,
+    onNextButtonClick,
   };
 };
 
 export const Carousel: React.FC<PropType> = (props) => {
   const { slides, options } = props;
-  const progressNode = useRef<HTMLDivElement>(null);
 
   const [emblaRef, emblaApi] = useEmblaCarousel(options, [
-    Autoplay({ playOnInit: true, delay: 3000 }),
+    Autoplay({ playOnInit: true, delay: 3000, stopOnInteraction: false, stopOnMouseEnter: true }),
   ]); 
 
-  const { autoplayIsPlaying, toggleAutoplay, onAutoplayButtonClick } =
-    useAutoplay(emblaApi);
-
-  const { showAutoplayProgress } = useAutoplayProgress(
-    emblaApi,
-    progressNode as React.RefObject<HTMLElement>
-  );
+  const { onAutoplayButtonClick } = useAutoplay(emblaApi);
 
   const { selectedIndex, scrollSnaps, onDotButtonClick } =
     useDotButton(emblaApi);
 
+  const {
+    prevBtnDisabled,
+    nextBtnDisabled,
+    onPrevButtonClick,
+    onNextButtonClick,
+  } = usePrevNextButtons(emblaApi);
+
   return (
-    <div className="">
+    <div className="relative group">
       <div className="overflow-hidden" ref={emblaRef}>
         <div className="flex touch-pan-y touch-pinch-zoom ml-auto mr-3">
           {slides.map((slideContent, index) => (
-            <div className="flex-[0_0_100%] lg:flex-[0_0_70%]  pl-3 transform-gpu" key={index}>
+            <div className="flex-[0_0_100%] lg:flex-[0_0_70%] pl-3 transform-gpu" key={index}>
               {slideContent}
             </div>
           ))}
         </div>
       </div>
+      
+      <Button
+        size="icon"
+        variant="secondary"
+        className="absolute left-2 top-1/2 -translate-y-1/2 z-10 rounded-full h-10 w-10 bg-background/50 hover:bg-background/75 transition-colors md:left-4"
+        onClick={() => onAutoplayButtonClick(onPrevButtonClick)}
+        disabled={prevBtnDisabled}
+      >
+        <ChevronLeft className="h-6 w-6" />
+      </Button>
+      <Button
+        size="icon"
+        variant="secondary"
+        className="absolute right-2 top-1/2 -translate-y-1/2 z-10 rounded-full h-10 w-10 bg-background/50 hover:bg-background/75 transition-colors md:right-4"
+        onClick={() => onAutoplayButtonClick(onNextButtonClick)}
+        disabled={nextBtnDisabled}
+      >
+        <ChevronRight className="h-6 w-6" />
+      </Button>
 
-      <div className="flex mx-auto max-w-80 justify-between items-center gap-3 mt-7">
+      <div className="flex mx-auto max-w-80 justify-center items-center gap-3 mt-7">
         <div className="flex justify-center gap-2">
           {scrollSnaps.map((_, index) => (
             <DotButton
@@ -230,28 +209,6 @@ export const Carousel: React.FC<PropType> = (props) => {
             />
           ))}
         </div>
-
-        <div
-          className={`rounded-[1.8rem] border-2 border-border bg-background relative h-2 justify-self-center self-center w-40 max-w-[90%] overflow-hidden transition-opacity duration-300 ease-in-out ${
-            showAutoplayProgress ? "opacity-100" : "opacity-0"
-          }`}
-        >
-          <div
-            className="bg-foreground absolute w-full top-0 bottom-0 -left-full animate-[autoplay-progress_linear_1] [animation-play-state:running]"
-            ref={progressNode}
-            style={{
-              animationPlayState: showAutoplayProgress ? "running" : "paused",
-            }}
-          />
-        </div>
-
-        <Button size={'icon'} variant={"secondary"} onClick={toggleAutoplay} type="button">
-          {autoplayIsPlaying ? (
-            <Pause fill="currentColor" />
-          ) : (
-            <Play fill="currentColor" />
-          )}
-        </Button>
       </div>
     </div>
   );
