@@ -27,6 +27,14 @@ export default function DifferentiatorsSection() {
   return (
     <section className="relative py-20 lg:py-32 bg-secondary overflow-hidden">
       <div className="container mx-auto px-4">
+        <AnimateWrapper className="text-center mb-12">
+          <h2 className="font-headline text-3xl md:text-4xl font-semibold text-primary">
+            Nossos Diferenciais
+          </h2>
+          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">
+            Estes são os pilares que sustentam a qualidade e a confiança em nosso trabalho, garantindo a sua satisfação.
+          </p>
+        </AnimateWrapper>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {differentiators.map((item, index) => (
             <AnimateWrapper key={item.title} delay={`${index * 30}ms`}>
